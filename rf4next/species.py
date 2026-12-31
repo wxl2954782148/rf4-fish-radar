@@ -118,6 +118,19 @@ def by_key(key: str | None) -> dict | None:
     for e in merged().values():
         if _norm(e.get("key")) == k:
             return e
+    # 兜底：用户同名条目 key 填错覆盖了内置条目时，不允许把游戏真实存在的内置鱼判成「未收录」。
+    # 保留游戏真实内置 key 可命中，同时合并用户自定义的非空重量阈值/品级设置。
+    for be in builtin().values():
+        if _norm(be.get("key")) == k:
+            ue = user().get(be["name"])
+            if ue:
+                out = dict(be)
+                for fld in ("zachet_g", "trophy_g", "rare_trophy_g", "rarity"):
+                    if ue.get(fld):
+                        out[fld] = ue[fld]
+                out["source"] = ue.get("source", "user")
+                return out
+            return be
     return None
 
 
