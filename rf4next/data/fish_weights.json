@@ -1,0 +1,4946 @@
+{
+ "schema_version": 1,
+ "source": {
+  "url": "https://rr4farmtrof.com/pages/knowledge-base/fish-weight.php",
+  "fetched_at": "2026-09-17",
+  "entries": 252,
+  "unit": "kg(原站) / g(本文件)"
+ },
+ "semantics": {
+  "zachet_g": "达标线 (Зачётный) —— 真达标判定；不是模型分界",
+  "chat_g": "公屏播报线 (Чатовый) —— 小/中 模型的分界",
+  "trophy_g": "上星 (稀有★) —— 大模型分界",
+  "rare_trophy_g": "超级稀有◆ —— 大模型分界",
+  "minimal_g": "最小重量",
+  "max_g": "最大重量"
+ },
+ "validation": {
+  "key_match": "251/251（243 精确 + 8 条 . ↔ _ 归一）",
+  "t1_zachet_is_lower_bound_of_达标": "0 违反 / 51 鱼种（0 = 通过）",
+  "t2_chat_is_upper_bound_of_不达标": "0 违反 / 39 鱼种（0 = 通过）",
+  "false_negative_rate": "154 / 746 条「不达标」记录其实 >= zachet（20.6%），旧口径会误判",
+  "cross_check": "trophy 与 rf4-stat 独立数据 250/252 一致，rare_trophy 246/252",
+  "nulls": {
+   "zachet_g": 0,
+   "trophy_g": 0,
+   "rare_trophy_g": 0,
+   "max_g": 0,
+   "chat_g": 34,
+   "minimal_g": 1
+  },
+  "boundary_small_medium": "公屏线 chat_g：与本地 1473 条鱼获的服务端等级对照，不符 15 条(1.0%)，全部为 ripus/vjun；修正这两条后 0 条不符",
+  "boundary_alternative_zachet": "若用达标线 zachet_g 作小/中分界，与游戏不符 154 条(10.5%) —— 不要用"
+ },
+ "not_in_project": [
+  "bs_salmon"
+ ],
+ "fish": {
+  "cetorhinus_m": {
+   "name_zh": "姥鲨",
+   "name_ru": "Акула гигантская",
+   "species_raw": "cetorhinus_m_m",
+   "in_project": true,
+   "zachet_g": 50000,
+   "chat_g": 90000,
+   "trophy_g": 1300000,
+   "rare_trophy_g": 2500000,
+   "minimal_g": 50000,
+   "max_g": 3999999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "somniosus_m": {
+   "name_zh": "小头睡鲨",
+   "name_ru": "Акула гренландская полярная",
+   "species_raw": "somniosus_m_m",
+   "in_project": true,
+   "zachet_g": 30000,
+   "chat_g": 100000,
+   "trophy_g": 600000,
+   "rare_trophy_g": 900000,
+   "minimal_g": 30000,
+   "max_g": 999999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "c_anguineus": {
+   "name_zh": "皱鳃鲨",
+   "name_ru": "Акула плащеносная",
+   "species_raw": "c_anguineus_m",
+   "in_project": true,
+   "zachet_g": 4500.0,
+   "chat_g": 8000,
+   "trophy_g": 50000,
+   "rare_trophy_g": 70000,
+   "minimal_g": 1000,
+   "max_g": 99999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "lamna_n": {
+   "name_zh": "鼠鲨",
+   "name_ru": "Акула сельдевая атлантическая",
+   "species_raw": "lamna_n_m",
+   "in_project": true,
+   "zachet_g": 3000,
+   "chat_g": 15000,
+   "trophy_g": 140000,
+   "rare_trophy_g": 190000,
+   "minimal_g": 3000,
+   "max_g": 250000,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "g_carp": {
+   "name_zh": "草鱼",
+   "name_ru": "Амур белый",
+   "species_raw": "g_carp_m",
+   "in_project": true,
+   "zachet_g": 2000,
+   "chat_g": 4000,
+   "trophy_g": 28000,
+   "rare_trophy_g": 40000,
+   "minimal_g": 100.0,
+   "max_g": 49999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Острог",
+    "Медвежье",
+    "Донец",
+    "Янтарное",
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "g_carp_albino": {
+   "name_zh": "白化草鱼",
+   "name_ru": "Амур белый альбинос",
+   "species_raw": "g_carp_albino_m",
+   "in_project": true,
+   "zachet_g": 3733.0,
+   "chat_g": 4000,
+   "trophy_g": 28000,
+   "rare_trophy_g": 40000,
+   "minimal_g": 3467.0,
+   "max_g": 49999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Медвежье"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "b_carp": {
+   "name_zh": "黑鲩",
+   "name_ru": "Амур чёрный",
+   "species_raw": "b_carp_m",
+   "in_project": true,
+   "zachet_g": 2000,
+   "chat_g": 4000,
+   "trophy_g": 28000,
+   "rare_trophy_g": 40000,
+   "minimal_g": 100.0,
+   "max_g": 49999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Острог",
+    "Медвежье"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "wa_bream": {
+   "name_zh": "白眼欧鳊",
+   "name_ru": "Белоглазка",
+   "species_raw": "wa_bream_m",
+   "in_project": true,
+   "zachet_g": 110.0,
+   "chat_g": null,
+   "trophy_g": 600.0,
+   "rare_trophy_g": 900.0,
+   "minimal_g": 30.0,
+   "max_g": 1099.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Вьюнок",
+    "Белая",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ладожское",
+    "Архипелаг",
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "wfish": {
+   "name_zh": "白鲑鱼",
+   "name_ru": "Белорыбица",
+   "species_raw": "wfish_m",
+   "in_project": true,
+   "zachet_g": 700.0,
+   "chat_g": 3000,
+   "trophy_g": 15000,
+   "rare_trophy_g": 25000,
+   "minimal_g": 100.0,
+   "max_g": 29999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "beluga": {
+   "name_zh": "欧洲鳇",
+   "name_ru": "Белуга каспийская",
+   "species_raw": "beluga_m",
+   "in_project": true,
+   "zachet_g": 15000,
+   "chat_g": 30000,
+   "trophy_g": 500000,
+   "rare_trophy_g": 1000000,
+   "minimal_g": 500.0,
+   "max_g": 1250000,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "ch_beluga": {
+   "name_zh": "黑海欧洲鰉",
+   "name_ru": "Белуга черноморская",
+   "species_raw": "ch_beluga_m",
+   "in_project": true,
+   "zachet_g": 37333.0,
+   "chat_g": 40000,
+   "trophy_g": 500000,
+   "rare_trophy_g": 1000000,
+   "minimal_g": 34667.0,
+   "max_g": 1250000,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Донец"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "zoarces_v": {
+   "name_zh": "绵鳚",
+   "name_ru": "Бельдюга европейская",
+   "species_raw": "zoarces_v_m",
+   "in_project": true,
+   "zachet_g": 140.0,
+   "chat_g": 180.0,
+   "trophy_g": 900.0,
+   "rare_trophy_g": 1300.0,
+   "minimal_g": 80.0,
+   "max_g": 1499.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "alfonsino": {
+   "name_zh": "十指金眼鲷",
+   "name_ru": "Берикс красный",
+   "species_raw": "alfonsino_m",
+   "in_project": true,
+   "zachet_g": 1446.0,
+   "chat_g": 6067.0,
+   "trophy_g": 9000,
+   "rare_trophy_g": 12000,
+   "minimal_g": 200.0,
+   "max_g": 15000,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "barsch": {
+   "name_zh": "俄罗斯梭吻鲈",
+   "name_ru": "Берш",
+   "species_raw": "barsch_m",
+   "in_project": true,
+   "zachet_g": 250.0,
+   "chat_g": 270.0,
+   "trophy_g": 1400.0,
+   "rare_trophy_g": 2200.0,
+   "minimal_g": 100.0,
+   "max_g": 2499.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Вьюнок",
+    "Донец",
+    "Сура"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "buffalo": {
+   "name_zh": "大口牛胭脂鱼",
+   "name_ru": "Буффало большеротый",
+   "species_raw": "buffalo_m",
+   "in_project": true,
+   "zachet_g": 926.0,
+   "chat_g": 2000,
+   "trophy_g": 15000,
+   "rare_trophy_g": 20000,
+   "minimal_g": 50.0,
+   "max_g": 24999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "bl_buffalo": {
+   "name_zh": "黑牛胭脂鱼",
+   "name_ru": "Буффало чёрный",
+   "species_raw": "bl_buffalo_m",
+   "in_project": true,
+   "zachet_g": 1000,
+   "chat_g": 2000,
+   "trophy_g": 15000,
+   "rare_trophy_g": 20000,
+   "minimal_g": 50.0,
+   "max_g": 24999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "valyok": {
+   "name_zh": "真柱白鲑",
+   "name_ru": "Валёк",
+   "species_raw": "valyok_m",
+   "in_project": true,
+   "zachet_g": 200.0,
+   "chat_g": 300.0,
+   "trophy_g": 1200.0,
+   "rare_trophy_g": 1600.0,
+   "minimal_g": 30.0,
+   "max_g": 1999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Тунгуска",
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "warm": {
+   "name_zh": "太阳鱼",
+   "name_ru": "Вармоус",
+   "species_raw": "warm_m",
+   "in_project": true,
+   "zachet_g": 100.0,
+   "chat_g": 110.0,
+   "trophy_g": 650.0,
+   "rare_trophy_g": 850.0,
+   "minimal_g": 30.0,
+   "max_g": 1099.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Лосиное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "vobla": {
+   "name_zh": "里海拟鲤",
+   "name_ru": "Вобла",
+   "species_raw": "vobla_m",
+   "in_project": true,
+   "zachet_g": 90.0,
+   "chat_g": 130.0,
+   "trophy_g": 500.0,
+   "rare_trophy_g": 800.0,
+   "minimal_g": 30.0,
+   "max_g": 999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "vyrezub": {
+   "name_zh": "黑库图拟鲤",
+   "name_ru": "Вырезуб",
+   "species_raw": "vyrezub_m",
+   "in_project": true,
+   "zachet_g": 300.0,
+   "chat_g": 1000,
+   "trophy_g": 5500.0,
+   "rare_trophy_g": 7500.0,
+   "minimal_g": 100.0,
+   "max_g": 8999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Донец"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "vjun": {
+   "name_zh": "泥鳅",
+   "name_ru": "Вьюн",
+   "species_raw": "vjun_m",
+   "in_project": true,
+   "zachet_g": 50.0,
+   "chat_g": 50.0,
+   "trophy_g": 200.0,
+   "rare_trophy_g": 250.0,
+   "minimal_g": 20.0,
+   "max_g": 299.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Комариное",
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "himant_g": {
+   "name_zh": "多指鞭冠𩽾𩾌",
+   "name_ru": "Гимантолоф атлантический",
+   "species_raw": "himant_g_m",
+   "in_project": true,
+   "zachet_g": 490.0,
+   "chat_g": 500.0,
+   "trophy_g": 7000,
+   "rare_trophy_g": 9000,
+   "minimal_g": 400.0,
+   "max_g": 10938.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "e_chub": {
+   "name_zh": "诸子鲦",
+   "name_ru": "Голавль",
+   "species_raw": "e.chub_m",
+   "in_project": true,
+   "zachet_g": 500.0,
+   "chat_g": 750.0,
+   "trophy_g": 4000,
+   "rare_trophy_g": 7000,
+   "minimal_g": 50.0,
+   "max_g": 7999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Комариное",
+    "Вьюнок",
+    "Острог",
+    "Белая",
+    "Медвежье",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ладожское",
+    "Янтарное",
+    "Архипелаг",
+    "Ахтуба",
+    "Медное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "a_char": {
+   "name_zh": "北极红点鲑",
+   "name_ru": "Голец арктический",
+   "species_raw": "a_char_m",
+   "in_project": true,
+   "zachet_g": 1500.0,
+   "chat_g": 2000,
+   "trophy_g": 11000,
+   "rare_trophy_g": 16000,
+   "minimal_g": 150.0,
+   "max_g": 19999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Куори",
+    "Тунгуска",
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "dr_char": {
+   "name_zh": "黄斑红点鲑",
+   "name_ru": "Голец Дрягина",
+   "species_raw": "dr_char_m",
+   "in_project": true,
+   "zachet_g": 1000,
+   "chat_g": 5500.0,
+   "trophy_g": 10000,
+   "rare_trophy_g": 14000,
+   "minimal_g": 100.0,
+   "max_g": 17500.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "chartus_kuoriius": {
+   "name_zh": "廓里湖红点鲑",
+   "name_ru": "Голец Куорский",
+   "species_raw": "chartus_kuoriius_m",
+   "in_project": true,
+   "zachet_g": 1000,
+   "chat_g": 2000,
+   "trophy_g": 22000,
+   "rare_trophy_g": 30000,
+   "minimal_g": 100.0,
+   "max_g": 39999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Куори"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "golets_lev": {
+   "name_zh": "莱文氏红点鲑",
+   "name_ru": "Голец Леванидова",
+   "species_raw": "golets_lev_m",
+   "in_project": true,
+   "zachet_g": 250.0,
+   "chat_g": 350.0,
+   "trophy_g": 1600.0,
+   "rare_trophy_g": 2100.0,
+   "minimal_g": 100.0,
+   "max_g": 2499.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "barb_toni": {
+   "name_zh": "董氏须鳅",
+   "name_ru": "Голец сибирский-усач",
+   "species_raw": "barb_toni_m",
+   "in_project": true,
+   "zachet_g": 30.0,
+   "chat_g": null,
+   "trophy_g": 65.0,
+   "rare_trophy_g": 80.0,
+   "minimal_g": 19.0,
+   "max_g": 99.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Тунгуска",
+    "Яма"
+   ],
+   "bait_min_kg": 0.025,
+   "bait_max_kg": 0.03
+  },
+  "golyan": {
+   "name_zh": "湖鱥",
+   "name_ru": "Гольян",
+   "species_raw": "golyan_m",
+   "in_project": true,
+   "zachet_g": 22.0,
+   "chat_g": 35.0,
+   "trophy_g": 100.0,
+   "rare_trophy_g": 160.0,
+   "minimal_g": 10.0,
+   "max_g": 199.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Куори",
+    "Ладожское",
+    "Архипелаг"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "l_minnow": {
+   "name_zh": "湖大吻鱥",
+   "name_ru": "Гольян озёрный",
+   "species_raw": "l_minnow_m",
+   "in_project": true,
+   "zachet_g": 35.0,
+   "chat_g": null,
+   "trophy_g": 100.0,
+   "rare_trophy_g": 160.0,
+   "minimal_g": 14.0,
+   "max_g": 199.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Тунгуска"
+   ],
+   "bait_min_kg": 0.025,
+   "bait_max_kg": 0.03
+  },
+  "gorbusha": {
+   "name_zh": "粉鲑",
+   "name_ru": "Горбуша",
+   "species_raw": "gorbusha_m",
+   "in_project": true,
+   "zachet_g": 400.0,
+   "chat_g": 600.0,
+   "trophy_g": 3000,
+   "rare_trophy_g": 4000,
+   "minimal_g": 100.0,
+   "max_g": 5499.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Тунгуска",
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "fwdrum": {
+   "name_zh": "淡水石首鱼",
+   "name_ru": "Горбыль речной",
+   "species_raw": "fwdrum_m",
+   "in_project": true,
+   "zachet_g": 1000,
+   "chat_g": 1200.0,
+   "trophy_g": 13500.0,
+   "rare_trophy_g": 19000,
+   "minimal_g": 100.0,
+   "max_g": 23750.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Лосиное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "meagre": {
+   "name_zh": "大西洋白姑鱼",
+   "name_ru": "Горбыль серебристый",
+   "species_raw": "meagre_m",
+   "in_project": true,
+   "zachet_g": 500.0,
+   "chat_g": 32750.0,
+   "trophy_g": 65000,
+   "rare_trophy_g": 90000,
+   "minimal_g": 500.0,
+   "max_g": 112500.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "chlamys_isl": {
+   "name_zh": "冰岛海扇蛤",
+   "name_ru": "Гребешок исландский",
+   "species_raw": "chlamys_isl_m",
+   "in_project": true,
+   "zachet_g": 100.0,
+   "chat_g": null,
+   "trophy_g": 350.0,
+   "rare_trophy_g": 450.0,
+   "minimal_g": 50.0,
+   "max_g": 599.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "s_bream": {
+   "name_zh": "银鲷鱼",
+   "name_ru": "Густера",
+   "species_raw": "s.bream_m",
+   "in_project": true,
+   "zachet_g": 140.0,
+   "chat_g": null,
+   "trophy_g": 800.0,
+   "rare_trophy_g": 1200.0,
+   "minimal_g": 30.0,
+   "max_g": 1399.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Комариное",
+    "Вьюнок",
+    "Острог",
+    "Белая",
+    "Куори",
+    "Медвежье",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ладожское",
+    "Янтарное",
+    "Архипелаг",
+    "Ахтуба",
+    "Медное"
+   ],
+   "bait_min_kg": 0.05,
+   "bait_max_kg": 0.1
+  },
+  "g_shad": {
+   "name_zh": "美洲真鰶",
+   "name_ru": "Доросома северная",
+   "species_raw": "g_shad_m",
+   "in_project": true,
+   "zachet_g": 180.0,
+   "chat_g": 200.0,
+   "trophy_g": 1100.0,
+   "rare_trophy_g": 1600.0,
+   "minimal_g": 30.0,
+   "max_g": 1999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Лосиное"
+   ],
+   "bait_min_kg": 0.03,
+   "bait_max_kg": 0.05
+  },
+  "dreissena": {
+   "name_zh": "河斑马纹贻贝",
+   "name_ru": "Дрейссена речная",
+   "species_raw": "dreissena_m",
+   "in_project": true,
+   "zachet_g": 40.0,
+   "chat_g": 80.0,
+   "trophy_g": 150.0,
+   "rare_trophy_g": 210.0,
+   "minimal_g": 20.0,
+   "max_g": 249.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Вьюнок",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "dace": {
+   "name_zh": "雅罗鱼",
+   "name_ru": "Елец",
+   "species_raw": "dace_m",
+   "in_project": true,
+   "zachet_g": 60.0,
+   "chat_g": null,
+   "trophy_g": 250.0,
+   "rare_trophy_g": 390.0,
+   "minimal_g": 30.0,
+   "max_g": 449.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Вьюнок",
+    "Белая",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ладожское",
+    "Архипелаг",
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "syb_elets": {
+   "name_zh": "贝加尔雅罗鱼",
+   "name_ru": "Елец сибирский",
+   "species_raw": "syb_elets_m",
+   "in_project": true,
+   "zachet_g": 60.0,
+   "chat_g": 66.0,
+   "trophy_g": 250.0,
+   "rare_trophy_g": 390.0,
+   "minimal_g": 30.0,
+   "max_g": 449.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "ruffe": {
+   "name_zh": "梅花鲈",
+   "name_ru": "Ёрш",
+   "species_raw": "ruffe_m",
+   "in_project": true,
+   "zachet_g": 40.0,
+   "chat_g": null,
+   "trophy_g": 140.0,
+   "rare_trophy_g": 220.0,
+   "minimal_g": 20.0,
+   "max_g": 249.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Комариное",
+    "Вьюнок",
+    "Острог",
+    "Белая",
+    "Куори",
+    "Медвежье",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ладожское",
+    "Янтарное",
+    "Архипелаг",
+    "Ахтуба",
+    "Медное",
+    "Тунгуска"
+   ],
+   "bait_min_kg": 0.04,
+   "bait_max_kg": 0.08
+  },
+  "ruffe_n": {
+   "name_zh": "长吻梅花鲈",
+   "name_ru": "Ёрш-носарь",
+   "species_raw": "ruffe_n_m",
+   "in_project": true,
+   "zachet_g": 45.0,
+   "chat_g": 100.0,
+   "trophy_g": 250.0,
+   "rare_trophy_g": 350.0,
+   "minimal_g": 30.0,
+   "max_g": 449.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Вьюнок",
+    "Донец"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "asp": {
+   "name_zh": "赤梢鱼",
+   "name_ru": "Жерех",
+   "species_raw": "asp_m",
+   "in_project": true,
+   "zachet_g": 1000,
+   "chat_g": 1700.0,
+   "trophy_g": 8000,
+   "rare_trophy_g": 13000,
+   "minimal_g": 100.0,
+   "max_g": 15999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Вьюнок",
+    "Белая",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "p_zubatka": {
+   "name_zh": "大西洋狼鳚",
+   "name_ru": "Зубатка полосатая",
+   "species_raw": "p_zubatka_m",
+   "in_project": true,
+   "zachet_g": 900.0,
+   "chat_g": 2000,
+   "trophy_g": 14500.0,
+   "rare_trophy_g": 19000,
+   "minimal_g": 300.0,
+   "max_g": 19999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "m_zubatka": {
+   "name_zh": "花狼鱼",
+   "name_ru": "Зубатка пятнистая",
+   "species_raw": "m_zubatka_m",
+   "in_project": true,
+   "zachet_g": 900.0,
+   "chat_g": 2000,
+   "trophy_g": 17000,
+   "rare_trophy_g": 22000,
+   "minimal_g": 300.0,
+   "max_g": 23999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "d_zubatka": {
+   "name_zh": "小齿狼鱼",
+   "name_ru": "Зубатка синяя",
+   "species_raw": "d_zubatka_m",
+   "in_project": true,
+   "zachet_g": 350.0,
+   "chat_g": 2000,
+   "trophy_g": 13000,
+   "rare_trophy_g": 17000,
+   "minimal_g": 300.0,
+   "max_g": 27999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "kaluga": {
+   "name_zh": "达氏鳇",
+   "name_ru": "Калуга",
+   "species_raw": "kaluga_m",
+   "in_project": true,
+   "zachet_g": 15000,
+   "chat_g": 30000,
+   "trophy_g": 500000,
+   "rare_trophy_g": 1000000,
+   "minimal_g": 500.0,
+   "max_g": 1250000,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "c_squid": {
+   "name_zh": "欧洲鱿鱼",
+   "name_ru": "Кальмар обыкновенный",
+   "species_raw": "c_squid_m",
+   "in_project": true,
+   "zachet_g": 300.0,
+   "chat_g": 500.0,
+   "trophy_g": 2000,
+   "rare_trophy_g": 2400.0,
+   "minimal_g": 200.0,
+   "max_g": 2999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "sea_kambala": {
+   "name_zh": "欧鲽",
+   "name_ru": "Камбала морская",
+   "species_raw": "sea_kambala_m",
+   "in_project": true,
+   "zachet_g": 400.0,
+   "chat_g": 800.0,
+   "trophy_g": 4500.0,
+   "rare_trophy_g": 5500.0,
+   "minimal_g": 150.0,
+   "max_g": 6999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "hippoglos_p": {
+   "name_zh": "长拟庸鲽",
+   "name_ru": "Камбала палтусовидная",
+   "species_raw": "hippoglos_p_m",
+   "in_project": true,
+   "zachet_g": 500.0,
+   "chat_g": 700.0,
+   "trophy_g": 4000,
+   "rare_trophy_g": 5000,
+   "minimal_g": 150.0,
+   "max_g": 6499.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "lh_kambala": {
+   "name_zh": "长吻黄盖鲽",
+   "name_ru": "Камбала хоботная",
+   "species_raw": "lh_kambala_m",
+   "in_project": true,
+   "zachet_g": 400.0,
+   "chat_g": 450.0,
+   "trophy_g": 3000,
+   "rare_trophy_g": 4000,
+   "minimal_g": 100.0,
+   "max_g": 4999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "karasekarp": {
+   "name_zh": "鲤鲫",
+   "name_ru": "Карасекарп",
+   "species_raw": "karasekarp_m",
+   "in_project": true,
+   "zachet_g": 400.0,
+   "chat_g": 450.0,
+   "trophy_g": 3000,
+   "rare_trophy_g": 4000,
+   "minimal_g": 100.0,
+   "max_g": 4999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Медное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "c_carp": {
+   "name_zh": "金鲫",
+   "name_ru": "Карась золотой",
+   "species_raw": "c.carp_m",
+   "in_project": true,
+   "zachet_g": 280.0,
+   "chat_g": 350.0,
+   "trophy_g": 1800.0,
+   "rare_trophy_g": 2900.0,
+   "minimal_g": 30.0,
+   "max_g": 3499.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Комариное",
+    "Вьюнок",
+    "Острог",
+    "Белая",
+    "Куори",
+    "Медвежье",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ладожское",
+    "Янтарное",
+    "Архипелаг",
+    "Ахтуба",
+    "Медное",
+    "Тунгуска"
+   ],
+   "bait_min_kg": 0.1,
+   "bait_max_kg": 0.15
+  },
+  "crucian": {
+   "name_zh": "银鲫",
+   "name_ru": "Карась серебряный",
+   "species_raw": "crucian_m",
+   "in_project": true,
+   "zachet_g": 300.0,
+   "chat_g": 350.0,
+   "trophy_g": 1900.0,
+   "rare_trophy_g": 3200.0,
+   "minimal_g": 30.0,
+   "max_g": 3999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Комариное",
+    "Вьюнок",
+    "Острог",
+    "Белая",
+    "Куори",
+    "Медвежье",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ладожское",
+    "Янтарное",
+    "Архипелаг",
+    "Ахтуба",
+    "Медное",
+    "Тунгуска"
+   ],
+   "bait_min_kg": 0.1,
+   "bait_max_kg": 0.15
+  },
+  "n_carp": {
+   "name_zh": "无鳞鲤",
+   "name_ru": "Карп голый",
+   "species_raw": "n_carp_m",
+   "in_project": true,
+   "zachet_g": 3000,
+   "chat_g": 5000,
+   "trophy_g": 30000,
+   "rare_trophy_g": 45000,
+   "minimal_g": 100.0,
+   "max_g": 59999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Медвежье",
+    "Янтарное",
+    "Медное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "n_carp_albino": {
+   "name_zh": "无鳞鲤（白化）",
+   "name_ru": "Карп голый - альбинос",
+   "species_raw": "n_carp_albino_m",
+   "in_project": true,
+   "zachet_g": 100.0,
+   "chat_g": 5000,
+   "trophy_g": 30000,
+   "rare_trophy_g": 45000,
+   "minimal_g": 100.0,
+   "max_g": 59999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Янтарное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "n_carp_ghost": {
+   "name_zh": "无鳞鲤 （人面鲤）",
+   "name_ru": "Карп голый - призрак",
+   "species_raw": "n_carp_ghost_m",
+   "in_project": true,
+   "zachet_g": 100.0,
+   "chat_g": 5000,
+   "trophy_g": 30000,
+   "rare_trophy_g": 45000,
+   "minimal_g": 100.0,
+   "max_g": 59999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Янтарное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "din_n_carp": {
+   "name_zh": "丁克斯无鳞鲤",
+   "name_ru": "Карп Динкенбюльский голый",
+   "species_raw": "din_n_carp_m",
+   "in_project": true,
+   "zachet_g": 2000,
+   "chat_g": 3500.0,
+   "trophy_g": 35000,
+   "rare_trophy_g": 45000,
+   "minimal_g": 200.0,
+   "max_g": 59999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Медное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "din_m_carp": {
+   "name_zh": "丁克斯镜鲤",
+   "name_ru": "Карп Динкенбюльский зеркальный",
+   "species_raw": "din_m_carp_m",
+   "in_project": true,
+   "zachet_g": 3000,
+   "chat_g": 3500.0,
+   "trophy_g": 35000,
+   "rare_trophy_g": 45000,
+   "minimal_g": 200.0,
+   "max_g": 59999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Медное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "din_l_carp": {
+   "name_zh": "丁克斯带形鲤",
+   "name_ru": "Карп Динкенбюльский линейный",
+   "species_raw": "din_l_carp_m",
+   "in_project": true,
+   "zachet_g": 2000,
+   "chat_g": 3500.0,
+   "trophy_g": 35000,
+   "rare_trophy_g": 45000,
+   "minimal_g": 200.0,
+   "max_g": 59999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Медное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "m_carp": {
+   "name_zh": "镜鲤",
+   "name_ru": "Карп зеркальный",
+   "species_raw": "m_carp_m",
+   "in_project": true,
+   "zachet_g": 3000,
+   "chat_g": 4000,
+   "trophy_g": 25000,
+   "rare_trophy_g": 40000,
+   "minimal_g": 100.0,
+   "max_g": 49999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Комариное",
+    "Медвежье",
+    "Янтарное",
+    "Медное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "m_carp_albino": {
+   "name_zh": "镜鲤（白化）",
+   "name_ru": "Карп зеркальный - альбинос",
+   "species_raw": "m_carp_albino_m",
+   "in_project": true,
+   "zachet_g": 100.0,
+   "chat_g": 4000,
+   "trophy_g": 25000,
+   "rare_trophy_g": 40000,
+   "minimal_g": 100.0,
+   "max_g": 49999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Янтарное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "m_carp_ghost": {
+   "name_zh": "镜鲤（人面鲤）",
+   "name_ru": "Карп зеркальный - призрак",
+   "species_raw": "m_carp_ghost_m",
+   "in_project": true,
+   "zachet_g": 100.0,
+   "chat_g": 4000,
+   "trophy_g": 25000,
+   "rare_trophy_g": 40000,
+   "minimal_g": 100.0,
+   "max_g": 49999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Янтарное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "yotsushiro": {
+   "name_zh": "四白锦鲤",
+   "name_ru": "Карп Кои Ёцусиро",
+   "species_raw": "yotsushiro_m",
+   "in_project": true,
+   "zachet_g": 2000,
+   "chat_g": null,
+   "trophy_g": 25000,
+   "rare_trophy_g": 32000,
+   "minimal_g": 250.0,
+   "max_g": 39999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Медное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "kohaku": {
+   "name_zh": "红白锦鲤",
+   "name_ru": "Карп Кои Кохаку",
+   "species_raw": "kohaku_m",
+   "in_project": true,
+   "zachet_g": 2000,
+   "chat_g": null,
+   "trophy_g": 25000,
+   "rare_trophy_g": 32000,
+   "minimal_g": 250.0,
+   "max_g": 39999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Медное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "m_goshiki": {
+   "name_zh": "圆点五色锦鲤",
+   "name_ru": "Карп Кои Мамэсибори Госики",
+   "species_raw": "m_goshiki_m",
+   "in_project": true,
+   "zachet_g": 2000,
+   "chat_g": null,
+   "trophy_g": 25000,
+   "rare_trophy_g": 32000,
+   "minimal_g": 250.0,
+   "max_g": 39999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Медное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "midori_g": {
+   "name_zh": "绿鲤",
+   "name_ru": "Карп Кои Мидори-гои",
+   "species_raw": "midori_g_m",
+   "in_project": true,
+   "zachet_g": 1125.0,
+   "chat_g": 2000,
+   "trophy_g": 25000,
+   "rare_trophy_g": 32000,
+   "minimal_g": 250.0,
+   "max_g": 39999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Комариное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "n_asagi": {
+   "name_zh": "鸣海浅黄锦鲤",
+   "name_ru": "Карп Кои Наруми Асаги",
+   "species_raw": "n_asagi_m",
+   "in_project": true,
+   "zachet_g": 2000,
+   "chat_g": null,
+   "trophy_g": 25000,
+   "rare_trophy_g": 32000,
+   "minimal_g": 250.0,
+   "max_g": 39999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Медное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "o_ogon": {
+   "name_zh": "橙黄金锦鲤",
+   "name_ru": "Карп Кои Орэндзи Огон",
+   "species_raw": "o_ogon_m",
+   "in_project": true,
+   "zachet_g": 2000,
+   "chat_g": null,
+   "trophy_g": 25000,
+   "rare_trophy_g": 32000,
+   "minimal_g": 250.0,
+   "max_g": 39999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Медное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "hi_utsri": {
+   "name_zh": "绯写锦鲤",
+   "name_ru": "Карп Кои Хи Уцури",
+   "species_raw": "hi_utsri_m",
+   "in_project": true,
+   "zachet_g": 2000,
+   "chat_g": null,
+   "trophy_g": 25000,
+   "rare_trophy_g": 32000,
+   "minimal_g": 250.0,
+   "max_g": 39999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Медное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "m_carp_red": {
+   "name_zh": "匈红鲤（镜鲤）",
+   "name_ru": "Карп красный Старвас - зеркальный",
+   "species_raw": "m_carp_red_m",
+   "in_project": true,
+   "zachet_g": 3000,
+   "chat_g": 4000,
+   "trophy_g": 25000,
+   "rare_trophy_g": 40000,
+   "minimal_g": 100.0,
+   "max_g": 49999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Янтарное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "carp_red": {
+   "name_zh": "匈红鲤(鳞鲤)",
+   "name_ru": "Карп красный Старвас - чешуйчатый",
+   "species_raw": "carp_red_m",
+   "in_project": true,
+   "zachet_g": 1000,
+   "chat_g": 3000,
+   "trophy_g": 20000,
+   "rare_trophy_g": 30000,
+   "minimal_g": 100.0,
+   "max_g": 39999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Янтарное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "l_carp": {
+   "name_zh": "带形镜鲤",
+   "name_ru": "Карп линейный",
+   "species_raw": "l_carp_m",
+   "in_project": true,
+   "zachet_g": 3000,
+   "chat_g": 4000,
+   "trophy_g": 25000,
+   "rare_trophy_g": 40000,
+   "minimal_g": 100.0,
+   "max_g": 49999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Янтарное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "l_carp_albino": {
+   "name_zh": "带形镜鲤(白化)",
+   "name_ru": "Карп линейный - альбинос",
+   "species_raw": "l_carp_albino_m",
+   "in_project": true,
+   "zachet_g": 100.0,
+   "chat_g": 4000,
+   "trophy_g": 25000,
+   "rare_trophy_g": 40000,
+   "minimal_g": 100.0,
+   "max_g": 49999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Янтарное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "l_carp_ghost": {
+   "name_zh": "带形镜鲤(人面鲤)",
+   "name_ru": "Карп линейный - призрак",
+   "species_raw": "l_carp_ghost_m",
+   "in_project": true,
+   "zachet_g": 100.0,
+   "chat_g": 4000,
+   "trophy_g": 25000,
+   "rare_trophy_g": 40000,
+   "minimal_g": 100.0,
+   "max_g": 49999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Янтарное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "r_carp": {
+   "name_zh": "框形镜鲤",
+   "name_ru": "Карп рамчатый",
+   "species_raw": "r_carp_m",
+   "in_project": true,
+   "zachet_g": 3000,
+   "chat_g": 4000,
+   "trophy_g": 25000,
+   "rare_trophy_g": 40000,
+   "minimal_g": 100.0,
+   "max_g": 49999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Янтарное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "r_carp_albino": {
+   "name_zh": "框形镜鲤（白化）",
+   "name_ru": "Карп рамчатый - альбинос",
+   "species_raw": "r_carp_albino_m",
+   "in_project": true,
+   "zachet_g": 100.0,
+   "chat_g": 4000,
+   "trophy_g": 25000,
+   "rare_trophy_g": 40000,
+   "minimal_g": 100.0,
+   "max_g": 49999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Янтарное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "r_carp_ghost": {
+   "name_zh": "框形镜鲤（人面鲤）",
+   "name_ru": "Карп рамчатый - призрак",
+   "species_raw": "r_carp_ghost_m",
+   "in_project": true,
+   "zachet_g": 100.0,
+   "chat_g": 4000,
+   "trophy_g": 25000,
+   "rare_trophy_g": 40000,
+   "minimal_g": 100.0,
+   "max_g": 49999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Янтарное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "s_freaks": {
+   "name_zh": "C2超级怪胎",
+   "name_ru": "Карп Супер Фрикс",
+   "species_raw": "s_freaks_m",
+   "in_project": true,
+   "zachet_g": 3000,
+   "chat_g": 3500.0,
+   "trophy_g": 30000,
+   "rare_trophy_g": 40000,
+   "minimal_g": 400.0,
+   "max_g": 49999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Медное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "carp": {
+   "name_zh": "普通鲤鱼",
+   "name_ru": "Карп чешуйчатый",
+   "species_raw": "carp_m",
+   "in_project": true,
+   "zachet_g": 1000,
+   "chat_g": 3000,
+   "trophy_g": 20000,
+   "rare_trophy_g": 30000,
+   "minimal_g": 100.0,
+   "max_g": 39999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Комариное",
+    "Вьюнок",
+    "Острог",
+    "Белая",
+    "Куори",
+    "Медвежье",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ладожское",
+    "Янтарное",
+    "Архипелаг",
+    "Ахтуба",
+    "Медное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "carp_albino": {
+   "name_zh": "鳞鲤(白化)",
+   "name_ru": "Карп чешуйчатый - альбинос",
+   "species_raw": "carp_albino_m",
+   "in_project": true,
+   "zachet_g": 100.0,
+   "chat_g": 3000,
+   "trophy_g": 20000,
+   "rare_trophy_g": 30000,
+   "minimal_g": 100.0,
+   "max_g": 39999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Янтарное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "carp_ghost": {
+   "name_zh": "鳞鲤(人面鲤)",
+   "name_ru": "Карп чешуйчатый - призрак",
+   "species_raw": "carp_ghost_m",
+   "in_project": true,
+   "zachet_g": 100.0,
+   "chat_g": 3000,
+   "trophy_g": 20000,
+   "rare_trophy_g": 30000,
+   "minimal_g": 100.0,
+   "max_g": 39999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Янтарное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "katran": {
+   "name_zh": "白斑角鲨",
+   "name_ru": "Катран",
+   "species_raw": "katran_m",
+   "in_project": true,
+   "zachet_g": 600.0,
+   "chat_g": 1500.0,
+   "trophy_g": 7000,
+   "rare_trophy_g": 10000,
+   "minimal_g": 300.0,
+   "max_g": 11999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "m_scorpius": {
+   "name_zh": "短角大杜父鱼",
+   "name_ru": "Керчак европейский",
+   "species_raw": "m_scorpius_m",
+   "in_project": true,
+   "zachet_g": 300.0,
+   "chat_g": 600.0,
+   "trophy_g": 3000,
+   "rare_trophy_g": 4000,
+   "minimal_g": 100.0,
+   "max_g": 4999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "keta": {
+   "name_zh": "大麻哈鱼",
+   "name_ru": "Кета",
+   "species_raw": "keta_m",
+   "in_project": true,
+   "zachet_g": 1500.0,
+   "chat_g": 1800.0,
+   "trophy_g": 8000,
+   "rare_trophy_g": 10000,
+   "minimal_g": 900.0,
+   "max_g": 11999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "kijuch": {
+   "name_zh": "银鲑",
+   "name_ru": "Кижуч",
+   "species_raw": "kijuch_m",
+   "in_project": true,
+   "zachet_g": 750.0,
+   "chat_g": 1000,
+   "trophy_g": 5500.0,
+   "rare_trophy_g": 7000,
+   "minimal_g": 300.0,
+   "max_g": 7999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "stickleback_ninesp": {
+   "name_zh": "九棘刺",
+   "name_ru": "Колюшка девятииглая",
+   "species_raw": "stickleback_ninesp_m",
+   "in_project": true,
+   "zachet_g": 18.0,
+   "chat_g": 25.0,
+   "trophy_g": 70.0,
+   "rare_trophy_g": 90.0,
+   "minimal_g": 10.0,
+   "max_g": 99.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "stickleback_ss": {
+   "name_zh": "平腹多刺魚",
+   "name_ru": "Колюшка малая южная",
+   "species_raw": "stickleback_ss_m",
+   "in_project": true,
+   "zachet_g": 25.0,
+   "chat_g": null,
+   "trophy_g": 70.0,
+   "rare_trophy_g": 90.0,
+   "minimal_g": 10.0,
+   "max_g": 99.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "stickleback_threesp": {
+   "name_zh": "三刺鱼",
+   "name_ru": "Колюшка трёхиглая",
+   "species_raw": "stickleback_threesp_m",
+   "in_project": true,
+   "zachet_g": 18.0,
+   "chat_g": 25.0,
+   "trophy_g": 70.0,
+   "rare_trophy_g": 90.0,
+   "minimal_g": 10.0,
+   "max_g": 99.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Ладожское",
+    "Архипелаг",
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "conger": {
+   "name_zh": "欧洲康吉鳗",
+   "name_ru": "Конгер",
+   "species_raw": "conger_m",
+   "in_project": true,
+   "zachet_g": 500.0,
+   "chat_g": 8000,
+   "trophy_g": 60000,
+   "rare_trophy_g": 75000,
+   "minimal_g": 500.0,
+   "max_g": 99999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "e_smelt": {
+   "name_zh": "胡瓜鱼",
+   "name_ru": "Корюшка",
+   "species_raw": "e_smelt_m",
+   "in_project": true,
+   "zachet_g": 40.0,
+   "chat_g": null,
+   "trophy_g": 130.0,
+   "rare_trophy_g": 200.0,
+   "minimal_g": 20.0,
+   "max_g": 249.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Ладожское",
+    "Архипелаг"
+   ],
+   "bait_min_kg": 0.04,
+   "bait_max_kg": 0.08
+  },
+  "a_smelt": {
+   "name_zh": "亚洲胡瓜鱼",
+   "name_ru": "Корюшка азиатская",
+   "species_raw": "a_smelt_m",
+   "in_project": true,
+   "zachet_g": 40.0,
+   "chat_g": 80.0,
+   "trophy_g": 270.0,
+   "rare_trophy_g": 320.0,
+   "minimal_g": 20.0,
+   "max_g": 349.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Тунгуска",
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "rk_crab": {
+   "name_zh": "帝王蟹",
+   "name_ru": "Краб камчатский",
+   "species_raw": "rk_crab_m",
+   "in_project": true,
+   "zachet_g": 500.0,
+   "chat_g": 4000,
+   "trophy_g": 7500.0,
+   "rare_trophy_g": 9000,
+   "minimal_g": 400.0,
+   "max_g": 11999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "ed_crab": {
+   "name_zh": "食用蟹",
+   "name_ru": "Краб съедобный",
+   "species_raw": "ed_crab_m",
+   "in_project": true,
+   "zachet_g": 350.0,
+   "chat_g": 500.0,
+   "trophy_g": 1800.0,
+   "rare_trophy_g": 2200.0,
+   "minimal_g": 200.0,
+   "max_g": 2999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "white_crappie": {
+   "name_zh": "白刺盖太阳鱼",
+   "name_ru": "Краппи белый",
+   "species_raw": "white_crappie_m",
+   "in_project": true,
+   "zachet_g": 220.0,
+   "chat_g": 240.0,
+   "trophy_g": 1350.0,
+   "rare_trophy_g": 2000,
+   "minimal_g": 50.0,
+   "max_g": 2499.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Лосиное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "black_crappie": {
+   "name_zh": "黑斑刺盖太阳鱼",
+   "name_ru": "Краппи чёрный",
+   "species_raw": "black_crappie_m",
+   "in_project": true,
+   "zachet_g": 145.0,
+   "chat_g": 240.0,
+   "trophy_g": 1600.0,
+   "rare_trophy_g": 2200.0,
+   "minimal_g": 50.0,
+   "max_g": 2699.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Лосиное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "chan_m": {
+   "name_zh": "蒙古红鲌",
+   "name_ru": "Краснопёр монгольский",
+   "species_raw": "chan_m_m",
+   "in_project": true,
+   "zachet_g": 100.0,
+   "chat_g": 1300.0,
+   "trophy_g": 2500.0,
+   "rare_trophy_g": 3200.0,
+   "minimal_g": 100.0,
+   "max_g": 3999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "trib_h": {
+   "name_zh": "珠星三块鱼",
+   "name_ru": "Краснопёр-Угай крупночешуйчатый",
+   "species_raw": "trib_h_m",
+   "in_project": true,
+   "zachet_g": 180.0,
+   "chat_g": 200.0,
+   "trophy_g": 1200.0,
+   "rare_trophy_g": 1500.0,
+   "minimal_g": 100.0,
+   "max_g": 1799.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "rudd": {
+   "name_zh": "红鳍鱼",
+   "name_ru": "Краснопёрка",
+   "species_raw": "rudd_m",
+   "in_project": true,
+   "zachet_g": 250.0,
+   "chat_g": null,
+   "trophy_g": 1500.0,
+   "rare_trophy_g": 2000,
+   "minimal_g": 50.0,
+   "max_g": 2499.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Донец",
+    "Сура",
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "kunja": {
+   "name_zh": "白斑红点鲑",
+   "name_ru": "Кунджа",
+   "species_raw": "kunja_m",
+   "in_project": true,
+   "zachet_g": 1000,
+   "chat_g": 1800.0,
+   "trophy_g": 10000,
+   "rare_trophy_g": 14000,
+   "minimal_g": 100.0,
+   "max_g": 15999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "bs_salmon": {
+   "name_zh": "隆头鳟",
+   "name_ru": "Кумжа черноморская",
+   "species_raw": "bs_salmon_m",
+   "in_project": false,
+   "zachet_g": 600.0,
+   "chat_g": 2000,
+   "trophy_g": 14000,
+   "rare_trophy_g": 20000,
+   "minimal_g": 350.0,
+   "max_g": 24999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Северский Донец"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "kutum": {
+   "name_zh": "库图拟鲤",
+   "name_ru": "Кутум",
+   "species_raw": "kutum_m",
+   "in_project": true,
+   "zachet_g": 600.0,
+   "chat_g": 1000,
+   "trophy_g": 5000,
+   "rare_trophy_g": 7000,
+   "minimal_g": 100.0,
+   "max_g": 7999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "s_bass": {
+   "name_zh": "条纹狼鲈",
+   "name_ru": "Лаврак полосатый",
+   "species_raw": "s_bass_m",
+   "in_project": true,
+   "zachet_g": 2000,
+   "chat_g": 16000,
+   "trophy_g": 30000,
+   "rare_trophy_g": 45000,
+   "minimal_g": 100.0,
+   "max_g": 59999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Лосиное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "hs_bass": {
+   "name_zh": "杂交条纹狼鲈",
+   "name_ru": "Лаврак полосатый гибридный",
+   "species_raw": "hs_bass_m",
+   "in_project": true,
+   "zachet_g": 900.0,
+   "chat_g": null,
+   "trophy_g": 8000,
+   "rare_trophy_g": 10000,
+   "minimal_g": 100.0,
+   "max_g": 12500.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Лосиное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "lenok_o": {
+   "name_zh": "细鳞鲑",
+   "name_ru": "Ленок острорылый",
+   "species_raw": "lenok_o_m",
+   "in_project": true,
+   "zachet_g": 700.0,
+   "chat_g": 900.0,
+   "trophy_g": 5500.0,
+   "rare_trophy_g": 7000,
+   "minimal_g": 100.0,
+   "max_g": 7999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Тунгуска",
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "lenok_t": {
+   "name_zh": "图们江细鳞鲑",
+   "name_ru": "Ленок тупорылый",
+   "species_raw": "lenok_t_m",
+   "in_project": true,
+   "zachet_g": 500.0,
+   "chat_g": 800.0,
+   "trophy_g": 7500.0,
+   "rare_trophy_g": 9000,
+   "minimal_g": 150.0,
+   "max_g": 11999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "bream": {
+   "name_zh": "欧鳊",
+   "name_ru": "Лещ",
+   "species_raw": "bream_m",
+   "in_project": true,
+   "zachet_g": 750.0,
+   "chat_g": 1000,
+   "trophy_g": 4400.0,
+   "rare_trophy_g": 7000,
+   "minimal_g": 50.0,
+   "max_g": 7999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Комариное",
+    "Вьюнок",
+    "Острог",
+    "Белая",
+    "Куори",
+    "Медвежье",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ладожское",
+    "Янтарное",
+    "Архипелаг",
+    "Ахтуба",
+    "Медное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "e_bream": {
+   "name_zh": "东方欧鳊",
+   "name_ru": "Лещ восточный",
+   "species_raw": "e_bream_m",
+   "in_project": true,
+   "zachet_g": 750.0,
+   "chat_g": 1000,
+   "trophy_g": 4400.0,
+   "rare_trophy_g": 7000,
+   "minimal_g": 50.0,
+   "max_g": 7999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Ахтуба",
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "lycodes_s": {
+   "name_zh": "半裸狼绵鳚",
+   "name_ru": "Ликод полуголый",
+   "species_raw": "lycodes_s_m",
+   "in_project": true,
+   "zachet_g": 175.0,
+   "chat_g": 250.0,
+   "trophy_g": 1200.0,
+   "rare_trophy_g": 1500.0,
+   "minimal_g": 100.0,
+   "max_g": 1999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "lycodes_e": {
+   "name_zh": "伊氏狼绵鳚",
+   "name_ru": "Ликод Эсмарка",
+   "species_raw": "lycodes_e_m",
+   "in_project": true,
+   "zachet_g": 100.0,
+   "chat_g": 500.0,
+   "trophy_g": 2500.0,
+   "rare_trophy_g": 3300.0,
+   "minimal_g": 100.0,
+   "max_g": 4125.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "tench": {
+   "name_zh": "丁鱥",
+   "name_ru": "Линь",
+   "species_raw": "tench_m",
+   "in_project": true,
+   "zachet_g": 600.0,
+   "chat_g": 650.0,
+   "trophy_g": 4000,
+   "rare_trophy_g": 6000,
+   "minimal_g": 50.0,
+   "max_g": 7499.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Комариное",
+    "Вьюнок",
+    "Острог",
+    "Медвежье",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Янтарное",
+    "Ахтуба",
+    "Медное",
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "g_tench": {
+   "name_zh": "金丁鱥",
+   "name_ru": "Линь золотистый",
+   "species_raw": "g_tench_m",
+   "in_project": true,
+   "zachet_g": 600.0,
+   "chat_g": 800.0,
+   "trophy_g": 4000,
+   "rare_trophy_g": 6000,
+   "minimal_g": 50.0,
+   "max_g": 7499.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Комариное",
+    "Медвежье"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "kw_tench": {
+   "name_zh": "库尔斯多夫丁鱥",
+   "name_ru": "Линь Квольсдорфский",
+   "species_raw": "kw_tench_m",
+   "in_project": true,
+   "zachet_g": 400.0,
+   "chat_g": 750.0,
+   "trophy_g": 4000,
+   "rare_trophy_g": 6000,
+   "minimal_g": 50.0,
+   "max_g": 7499.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Медное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "a_salmon": {
+   "name_zh": "大西洋鲑",
+   "name_ru": "Лосось атлантический",
+   "species_raw": "a_salmon_m",
+   "in_project": true,
+   "zachet_g": 4000,
+   "chat_g": 5000,
+   "trophy_g": 30000,
+   "rare_trophy_g": 38000,
+   "minimal_g": 4000,
+   "max_g": 44999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Волхов",
+    "Ладожское",
+    "Архипелаг"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "k_salmon": {
+   "name_zh": "里海鲑鱼",
+   "name_ru": "Лосось каспийский",
+   "species_raw": "k_salmon_m",
+   "in_project": true,
+   "zachet_g": 3000,
+   "chat_g": 5000,
+   "trophy_g": 30000,
+   "rare_trophy_g": 50000,
+   "minimal_g": 3000,
+   "max_g": 59999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "l_salmon": {
+   "name_zh": "拉多加鲑",
+   "name_ru": "Лосось ладожский",
+   "species_raw": "l_salmon_m",
+   "in_project": true,
+   "zachet_g": 600.0,
+   "chat_g": 2000,
+   "trophy_g": 14000,
+   "rare_trophy_g": 20000,
+   "minimal_g": 350.0,
+   "max_g": 24999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Волхов",
+    "Ладожское",
+    "Архипелаг"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "frog": {
+   "name_zh": "青蛙",
+   "name_ru": "Лягушка",
+   "species_raw": "frog_m",
+   "in_project": true,
+   "zachet_g": 50.0,
+   "chat_g": 100.0,
+   "trophy_g": 190.0,
+   "rare_trophy_g": 250.0,
+   "minimal_g": 30.0,
+   "max_g": 299.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Комариное",
+    "Вьюнок",
+    "Острог",
+    "Белая",
+    "Куори",
+    "Медвежье",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ладожское",
+    "Янтарное",
+    "Ахтуба",
+    "Медное",
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "makrel": {
+   "name_zh": "大西洋鲭",
+   "name_ru": "Макрель атлантическая",
+   "species_raw": "makrel_m",
+   "in_project": true,
+   "zachet_g": 250.0,
+   "chat_g": 400.0,
+   "trophy_g": 2000,
+   "rare_trophy_g": 2800.0,
+   "minimal_g": 100.0,
+   "max_g": 3499.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "macrourus_b": {
+   "name_zh": "北大西洋长尾鳕",
+   "name_ru": "Макрурус северный",
+   "species_raw": "macrourus_b_m",
+   "in_project": true,
+   "zachet_g": 100.0,
+   "chat_g": 600.0,
+   "trophy_g": 3000,
+   "rare_trophy_g": 4000,
+   "minimal_g": 100.0,
+   "max_g": 4999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "malma": {
+   "name_zh": "花羔红点鲑",
+   "name_ru": "Мальма",
+   "species_raw": "malma_m",
+   "in_project": true,
+   "zachet_g": 750.0,
+   "chat_g": 1600.0,
+   "trophy_g": 7500.0,
+   "rare_trophy_g": 10000,
+   "minimal_g": 100.0,
+   "max_g": 11999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "menek": {
+   "name_zh": "单鳍鳕",
+   "name_ru": "Менёк",
+   "species_raw": "menek_m",
+   "in_project": true,
+   "zachet_g": 1800.0,
+   "chat_g": 2500.0,
+   "trophy_g": 18000,
+   "rare_trophy_g": 24000,
+   "minimal_g": 200.0,
+   "max_g": 29999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "merlang": {
+   "name_zh": "牙鳕",
+   "name_ru": "Мерланг",
+   "species_raw": "merlang_m",
+   "in_project": true,
+   "zachet_g": 300.0,
+   "chat_g": 600.0,
+   "trophy_g": 3000,
+   "rare_trophy_g": 4000,
+   "minimal_g": 100.0,
+   "max_g": 4999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "merluza": {
+   "name_zh": "欧洲无须鳕",
+   "name_ru": "Мерлуза",
+   "species_raw": "merluza_m",
+   "in_project": true,
+   "zachet_g": 900.0,
+   "chat_g": 1500.0,
+   "trophy_g": 9000,
+   "rare_trophy_g": 12000,
+   "minimal_g": 300.0,
+   "max_g": 14999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "x_gladius": {
+   "name_zh": "剑鱼",
+   "name_ru": "Меч-рыба",
+   "species_raw": "x_gladius_m",
+   "in_project": true,
+   "zachet_g": 8000,
+   "chat_g": 40000,
+   "trophy_g": 300000,
+   "rare_trophy_g": 450000,
+   "minimal_g": null,
+   "max_g": 562500.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "mytilus_ed": {
+   "name_zh": "贻贝",
+   "name_ru": "Мидия",
+   "species_raw": "mytilus_ed_m",
+   "in_project": true,
+   "zachet_g": 40.0,
+   "chat_g": null,
+   "trophy_g": 130.0,
+   "rare_trophy_g": 150.0,
+   "minimal_g": 30.0,
+   "max_g": 199.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "mikija": {
+   "name_zh": "堪察加虹鳟",
+   "name_ru": "Микижа",
+   "species_raw": "mikija_m",
+   "in_project": true,
+   "zachet_g": 1000,
+   "chat_g": 1600.0,
+   "trophy_g": 8000,
+   "rare_trophy_g": 10000,
+   "minimal_g": 150.0,
+   "max_g": 11999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "fe_lamprey": {
+   "name_zh": "雷氏七鳃鳗",
+   "name_ru": "Минога дальневосточная ручьевая",
+   "species_raw": "fe_lamprey_m",
+   "in_project": true,
+   "zachet_g": 10.0,
+   "chat_g": null,
+   "trophy_g": 40.0,
+   "rare_trophy_g": 45.0,
+   "minimal_g": 9.0,
+   "max_g": 62.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Яма"
+   ],
+   "bait_min_kg": 0.02,
+   "bait_max_kg": 0.1
+  },
+  "c_lamprey": {
+   "name_zh": "里海七鳃鳗",
+   "name_ru": "Минога каспийская",
+   "species_raw": "c_lamprey_m",
+   "in_project": true,
+   "zachet_g": 57.0,
+   "chat_g": 103.0,
+   "trophy_g": 150.0,
+   "rare_trophy_g": 200.0,
+   "minimal_g": 10.0,
+   "max_g": 250.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Ахтуба"
+   ],
+   "bait_min_kg": 0.02,
+   "bait_max_kg": 0.1
+  },
+  "s_lamprey": {
+   "name_zh": "黑尾叉牙七鳃鳗",
+   "name_ru": "Минога сибирская",
+   "species_raw": "s_lamprey_m",
+   "in_project": true,
+   "zachet_g": 10.0,
+   "chat_g": null,
+   "trophy_g": 40.0,
+   "rare_trophy_g": 45.0,
+   "minimal_g": 9.0,
+   "max_g": 62.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Тунгуска"
+   ],
+   "bait_min_kg": 0.02,
+   "bait_max_kg": 0.1
+  },
+  "trid_lamprey": {
+   "name_zh": "叉牙楔齿七鳃鳗",
+   "name_ru": "Минога трёхзубая",
+   "species_raw": "trid_lamprey_m",
+   "in_project": true,
+   "zachet_g": 10.0,
+   "chat_g": null,
+   "trophy_g": 70.0,
+   "rare_trophy_g": 90.0,
+   "minimal_g": 9.0,
+   "max_g": 109.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Яма"
+   ],
+   "bait_min_kg": 0.02,
+   "bait_max_kg": 0.1
+  },
+  "u_lamprey": {
+   "name_zh": "乌克兰七鳃鳗",
+   "name_ru": "Минога украинская",
+   "species_raw": "u_lamprey_m",
+   "in_project": true,
+   "zachet_g": 30.0,
+   "chat_g": 50.0,
+   "trophy_g": 70.0,
+   "rare_trophy_g": 88.0,
+   "minimal_g": 10.0,
+   "max_g": 109.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Донец"
+   ],
+   "bait_min_kg": 0.02,
+   "bait_max_kg": 0.1
+  },
+  "molva": {
+   "name_zh": "蓝魣鳕",
+   "name_ru": "Мольва голубая",
+   "species_raw": "molva_m",
+   "in_project": true,
+   "zachet_g": 1500.0,
+   "chat_g": 3500.0,
+   "trophy_g": 25000,
+   "rare_trophy_g": 35000,
+   "minimal_g": 1350.0,
+   "max_g": 44999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "m_molva": {
+   "name_zh": "魣鳕",
+   "name_ru": "Мольва обыкновенная",
+   "species_raw": "m_molva_m",
+   "in_project": true,
+   "zachet_g": 1200.0,
+   "chat_g": 5000,
+   "trophy_g": 30000,
+   "rare_trophy_g": 40000,
+   "minimal_g": 1080.0,
+   "max_g": 49999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "lophius_p": {
+   "name_zh": "钓𩽾𩾌",
+   "name_ru": "Морской чёрт",
+   "species_raw": "lophius_p_m",
+   "in_project": true,
+   "zachet_g": 1000,
+   "chat_g": 5500.0,
+   "trophy_g": 35000,
+   "rare_trophy_g": 45000,
+   "minimal_g": 1000,
+   "max_g": 59999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "muksun": {
+   "name_zh": "穆松白鲑",
+   "name_ru": "Муксун",
+   "species_raw": "muksun_m",
+   "in_project": true,
+   "zachet_g": 700.0,
+   "chat_g": 1000,
+   "trophy_g": 6000,
+   "rare_trophy_g": 9000,
+   "minimal_g": 100.0,
+   "max_g": 11999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "burbot": {
+   "name_zh": "江鳕",
+   "name_ru": "Налим",
+   "species_raw": "burbot_m",
+   "in_project": true,
+   "zachet_g": 1000,
+   "chat_g": 1199.0,
+   "trophy_g": 9000,
+   "rare_trophy_g": 14000,
+   "minimal_g": 100.0,
+   "max_g": 17999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Вьюнок",
+    "Острог",
+    "Белая",
+    "Куори",
+    "Медвежье",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ладожское",
+    "Янтарное",
+    "Архипелаг",
+    "Ахтуба",
+    "Тунгуска",
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "neiva": {
+   "name_zh": "内维红点鲑",
+   "name_ru": "Нейва",
+   "species_raw": "neiva_m",
+   "in_project": true,
+   "zachet_g": 250.0,
+   "chat_g": 400.0,
+   "trophy_g": 1400.0,
+   "rare_trophy_g": 1700.0,
+   "minimal_g": 100.0,
+   "max_g": 2125.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "nelma": {
+   "name_zh": "白北鲑",
+   "name_ru": "Нельма",
+   "species_raw": "nelma_m",
+   "in_project": true,
+   "zachet_g": 1000,
+   "chat_g": 3000,
+   "trophy_g": 25000,
+   "rare_trophy_g": 30000,
+   "minimal_g": 300.0,
+   "max_g": 39999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "nerka": {
+   "name_zh": "红大麻哈鱼",
+   "name_ru": "Нерка",
+   "species_raw": "nerka_m",
+   "in_project": true,
+   "zachet_g": 800.0,
+   "chat_g": 800.0,
+   "trophy_g": 4500.0,
+   "rare_trophy_g": 6000,
+   "minimal_g": 400.0,
+   "max_g": 6999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "perch": {
+   "name_zh": "河鲈",
+   "name_ru": "Окунь",
+   "species_raw": "perch_m",
+   "in_project": true,
+   "zachet_g": 280.0,
+   "chat_g": 350.0,
+   "trophy_g": 1600.0,
+   "rare_trophy_g": 2700.0,
+   "minimal_g": 50.0,
+   "max_g": 3499.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Комариное",
+    "Вьюнок",
+    "Острог",
+    "Белая",
+    "Куори",
+    "Медвежье",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ладожское",
+    "Янтарное",
+    "Архипелаг",
+    "Ахтуба",
+    "Медное",
+    "Тунгуска",
+    "Яма"
+   ],
+   "bait_min_kg": 0.1,
+   "bait_max_kg": 0.15
+  },
+  "wh_bass": {
+   "name_zh": "金眼狼鲈",
+   "name_ru": "Окунь белый",
+   "species_raw": "wh_bass_m",
+   "in_project": true,
+   "zachet_g": 250.0,
+   "chat_g": null,
+   "trophy_g": 1800.0,
+   "rare_trophy_g": 2500.0,
+   "minimal_g": 50.0,
+   "max_g": 3099.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Лосиное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "lm_b_bass": {
+   "name_zh": "大口黑鲈",
+   "name_ru": "Окунь большеротый",
+   "species_raw": "lm_b_bass_m",
+   "in_project": true,
+   "zachet_g": 600.0,
+   "chat_g": 800.0,
+   "trophy_g": 6000,
+   "rare_trophy_g": 7500.0,
+   "minimal_g": 80.0,
+   "max_g": 9999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Лосиное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "polyprion": {
+   "name_zh": "多锯鲈",
+   "name_ru": "Окунь каменный",
+   "species_raw": "polyprion_m",
+   "in_project": true,
+   "zachet_g": 837.0,
+   "chat_g": 5000,
+   "trophy_g": 60000,
+   "rare_trophy_g": 75000,
+   "minimal_g": 837.0,
+   "max_g": 99999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "sm_bass": {
+   "name_zh": "小口黑鲈",
+   "name_ru": "Окунь малоротый",
+   "species_raw": "sm_bass_m",
+   "in_project": true,
+   "zachet_g": 350.0,
+   "chat_g": 400.0,
+   "trophy_g": 3000,
+   "rare_trophy_g": 4000,
+   "minimal_g": 80.0,
+   "max_g": 5499.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Лосиное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "sebastes_n": {
+   "name_zh": "金平鲉",
+   "name_ru": "Окунь морской золотистый",
+   "species_raw": "sebastes_n_m",
+   "in_project": true,
+   "zachet_g": 800.0,
+   "chat_g": 4900.0,
+   "trophy_g": 9000,
+   "rare_trophy_g": 11000,
+   "minimal_g": 300.0,
+   "max_g": 14999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "red_fish": {
+   "name_zh": "北海平鲉",
+   "name_ru": "Окунь морской норвежский",
+   "species_raw": "red_fish_m",
+   "in_project": true,
+   "zachet_g": 350.0,
+   "chat_g": 600.0,
+   "trophy_g": 3000,
+   "rare_trophy_g": 4000,
+   "minimal_g": 100.0,
+   "max_g": 4999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "bp_bass": {
+   "name_zh": "眼点丽鱼",
+   "name_ru": "Окунь павлиний",
+   "species_raw": "bp_bass_m",
+   "in_project": true,
+   "zachet_g": 450.0,
+   "chat_g": 500.0,
+   "trophy_g": 4000,
+   "rare_trophy_g": 5500.0,
+   "minimal_g": 80.0,
+   "max_g": 6999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Лосиное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "sp_bass": {
+   "name_zh": "斑点黑鲈",
+   "name_ru": "Окунь пятнистый",
+   "species_raw": "sp_bass_m",
+   "in_project": true,
+   "zachet_g": 400.0,
+   "chat_g": null,
+   "trophy_g": 3000,
+   "rare_trophy_g": 4000,
+   "minimal_g": 80.0,
+   "max_g": 4999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Лосиное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "pumps_sunfish": {
+   "name_zh": "驼背太阳鱼",
+   "name_ru": "Окунь солнечный",
+   "species_raw": "pumps_sunfish_m",
+   "in_project": true,
+   "zachet_g": 80.0,
+   "chat_g": 90.0,
+   "trophy_g": 450.0,
+   "rare_trophy_g": 600.0,
+   "minimal_g": 20.0,
+   "max_g": 699.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Донец"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "sebastes_m": {
+   "name_zh": "尖吻平鲉",
+   "name_ru": "Окунь-клювач",
+   "species_raw": "sebastes_m_m",
+   "in_project": true,
+   "zachet_g": 500.0,
+   "chat_g": 1100.0,
+   "trophy_g": 5500.0,
+   "rare_trophy_g": 7000,
+   "minimal_g": 200.0,
+   "max_g": 8999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "a_omul": {
+   "name_zh": "秋白鲑",
+   "name_ru": "Омуль арктический",
+   "species_raw": "a_omul_m",
+   "in_project": true,
+   "zachet_g": 500.0,
+   "chat_g": null,
+   "trophy_g": 3000,
+   "rare_trophy_g": 4000,
+   "minimal_g": 50.0,
+   "max_g": 4999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "b_omul": {
+   "name_zh": "贝加尔白鲑",
+   "name_ru": "Омуль байкальский",
+   "species_raw": "b_omul_m",
+   "in_project": true,
+   "zachet_g": 550.0,
+   "chat_g": 1000,
+   "trophy_g": 6000,
+   "rare_trophy_g": 7000,
+   "minimal_g": 100.0,
+   "max_g": 8750.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Архипелаг",
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "lampris_g": {
+   "name_zh": "斑点月鱼",
+   "name_ru": "Опах краснопёрый",
+   "species_raw": "lampris_g_m",
+   "in_project": true,
+   "zachet_g": 3000,
+   "chat_g": 12000,
+   "trophy_g": 140000,
+   "rare_trophy_g": 200000,
+   "minimal_g": 3000,
+   "max_g": 269999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "osetr_balt": {
+   "name_zh": "波罗的海鲟",
+   "name_ru": "Осётр балтийский",
+   "species_raw": "osetr_balt_m",
+   "in_project": true,
+   "zachet_g": 33400.0,
+   "chat_g": 66700.0,
+   "trophy_g": 200000,
+   "rare_trophy_g": 300000,
+   "minimal_g": 100.0,
+   "max_g": 400000,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Ладожское",
+    "Архипелаг"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "zs_sturgeon": {
+   "name_zh": "东西伯利亚鲟",
+   "name_ru": "Осётр восточносибирский",
+   "species_raw": "zs_sturgeon_m",
+   "in_project": true,
+   "zachet_g": 2000,
+   "chat_g": 15000,
+   "trophy_g": 100000,
+   "rare_trophy_g": 150000,
+   "minimal_g": 100.0,
+   "max_g": 199999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "l_sturgeon": {
+   "name_zh": "拉多加鲟",
+   "name_ru": "Осётр ладожский",
+   "species_raw": "l_sturgeon_m",
+   "in_project": true,
+   "zachet_g": 7500.0,
+   "chat_g": 14000,
+   "trophy_g": 60000,
+   "rare_trophy_g": 80000,
+   "minimal_g": 4000,
+   "max_g": 100000,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Архипелаг"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "p_sturgeon": {
+   "name_zh": "波斯鲟",
+   "name_ru": "Осётр персидский",
+   "species_raw": "p_sturgeon_m",
+   "in_project": true,
+   "zachet_g": 1000,
+   "chat_g": 33400.0,
+   "trophy_g": 100000,
+   "rare_trophy_g": 150000,
+   "minimal_g": 100.0,
+   "max_g": 199999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "r_sturgeon": {
+   "name_zh": "俄罗斯鲟",
+   "name_ru": "Осётр русский",
+   "species_raw": "r_sturgeon_m",
+   "in_project": true,
+   "zachet_g": 3000,
+   "chat_g": 10000,
+   "trophy_g": 50000,
+   "rare_trophy_g": 100000,
+   "minimal_g": 100.0,
+   "max_g": 129999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Донец",
+    "Сура",
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "palia_kr": {
+   "name_zh": "黑口红点鲑",
+   "name_ru": "Палия кряжевая",
+   "species_raw": "palia_kr_m",
+   "in_project": true,
+   "zachet_g": 400.0,
+   "chat_g": 700.0,
+   "trophy_g": 3000,
+   "rare_trophy_g": 4500.0,
+   "minimal_g": 250.0,
+   "max_g": 5999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Ладожское",
+    "Архипелаг"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "palia_lud": {
+   "name_zh": "粗壮红点鲑",
+   "name_ru": "Палия лудожная",
+   "species_raw": "palia_lud_m",
+   "in_project": true,
+   "zachet_g": 500.0,
+   "chat_g": 1100.0,
+   "trophy_g": 5000,
+   "rare_trophy_g": 7600.0,
+   "minimal_g": 250.0,
+   "max_g": 9999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Ладожское",
+    "Архипелаг"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "salvel_l": {
+   "name_zh": "美洲红点鲑",
+   "name_ru": "Палия обыкновенная",
+   "species_raw": "salvel_l_m",
+   "in_project": true,
+   "zachet_g": 500.0,
+   "chat_g": 900.0,
+   "trophy_g": 5000,
+   "rare_trophy_g": 7600.0,
+   "minimal_g": 250.0,
+   "max_g": 9887.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Куори",
+    "Ладожское",
+    "Архипелаг"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "halibut_w": {
+   "name_zh": "庸鲽",
+   "name_ru": "Палтус атлантический",
+   "species_raw": "halibut_w_m",
+   "in_project": true,
+   "zachet_g": 3000,
+   "chat_g": 12000,
+   "trophy_g": 150000,
+   "rare_trophy_g": 220000,
+   "minimal_g": 2700.0,
+   "max_g": 319999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "halibut_b": {
+   "name_zh": "马舌鲽",
+   "name_ru": "Палтус синекорый",
+   "species_raw": "halibut_b_m",
+   "in_project": true,
+   "zachet_g": 3000,
+   "chat_g": 15000,
+   "trophy_g": 25000,
+   "rare_trophy_g": 32000,
+   "minimal_g": 300.0,
+   "max_g": 44999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "sgar": {
+   "name_zh": "斑点雀鳝",
+   "name_ru": "Панцирник пятнистый",
+   "species_raw": "sgar_m",
+   "in_project": true,
+   "zachet_g": 1067.0,
+   "chat_g": 2033.0,
+   "trophy_g": 3000,
+   "rare_trophy_g": 4000,
+   "minimal_g": 100.0,
+   "max_g": 5000,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Лосиное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "peled": {
+   "name_zh": "高白鲑",
+   "name_ru": "Пелядь",
+   "species_raw": "peled_m",
+   "in_project": true,
+   "zachet_g": 500.0,
+   "chat_g": null,
+   "trophy_g": 3000,
+   "rare_trophy_g": 4000,
+   "minimal_g": 50.0,
+   "max_g": 4999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Куори",
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "freshwater_mussel": {
+   "name_zh": "珠蚌",
+   "name_ru": "Перловица",
+   "species_raw": "freshwater_mussel_m",
+   "in_project": true,
+   "zachet_g": 50.0,
+   "chat_g": 90.0,
+   "trophy_g": 190.0,
+   "rare_trophy_g": 280.0,
+   "minimal_g": 30.0,
+   "max_g": 349.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Вьюнок",
+    "Белая",
+    "Медвежье",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ахтуба",
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "gudgeon": {
+   "name_zh": "常见鮈鱼",
+   "name_ru": "Пескарь обыкновенный",
+   "species_raw": "gudgeon_m",
+   "in_project": true,
+   "zachet_g": 25.0,
+   "chat_g": 62.0,
+   "trophy_g": 100.0,
+   "rare_trophy_g": 160.0,
+   "minimal_g": 15.0,
+   "max_g": 199.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Вьюнок",
+    "Белая",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ахтуба"
+   ],
+   "bait_min_kg": 0.04,
+   "bait_max_kg": 0.06
+  },
+  "syb_gudgeon": {
+   "name_zh": "犬首鮈",
+   "name_ru": "Пескарь сибирский",
+   "species_raw": "syb_gudgeon_m",
+   "in_project": true,
+   "zachet_g": 25.0,
+   "chat_g": 87.0,
+   "trophy_g": 150.0,
+   "rare_trophy_g": 200.0,
+   "minimal_g": 15.0,
+   "max_g": 229.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Тунгуска"
+   ],
+   "bait_min_kg": 0.03,
+   "bait_max_kg": 0.04
+  },
+  "piksha": {
+   "name_zh": "黑线鳕",
+   "name_ru": "Пикша",
+   "species_raw": "piksha_m",
+   "in_project": true,
+   "zachet_g": 800.0,
+   "chat_g": 1500.0,
+   "trophy_g": 11000,
+   "rare_trophy_g": 13000,
+   "minimal_g": 200.0,
+   "max_g": 16999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "pinagor": {
+   "name_zh": "圆鳍鱼",
+   "name_ru": "Пинагор",
+   "species_raw": "pinagor_m",
+   "in_project": true,
+   "zachet_g": 500.0,
+   "chat_g": 700.0,
+   "trophy_g": 6000,
+   "rare_trophy_g": 7500.0,
+   "minimal_g": 100.0,
+   "max_g": 9499.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "c_roach": {
+   "name_zh": "常见拟鲤",
+   "name_ru": "Плотва обыкновенная",
+   "species_raw": "c.roach_m",
+   "in_project": true,
+   "zachet_g": 220.0,
+   "chat_g": 300.0,
+   "trophy_g": 1200.0,
+   "rare_trophy_g": 2000,
+   "minimal_g": 50.0,
+   "max_g": 2499.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Комариное",
+    "Вьюнок",
+    "Острог",
+    "Белая",
+    "Куори",
+    "Медвежье",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ладожское",
+    "Янтарное",
+    "Архипелаг",
+    "Ахтуба",
+    "Медное"
+   ],
+   "bait_min_kg": 0.05,
+   "bait_max_kg": 0.1
+  },
+  "syb_roach": {
+   "name_zh": "湖拟鲤",
+   "name_ru": "Плотва сибирская",
+   "species_raw": "syb_roach_m",
+   "in_project": true,
+   "zachet_g": 100.0,
+   "chat_g": 150.0,
+   "trophy_g": 600.0,
+   "rare_trophy_g": 700.0,
+   "minimal_g": 30.0,
+   "max_g": 799.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Тунгуска"
+   ],
+   "bait_min_kg": 0.04,
+   "bait_max_kg": 0.05
+  },
+  "bullhead_syb": {
+   "name_zh": "西伯利亚杜父鱼",
+   "name_ru": "Подкаменщик сибирский",
+   "species_raw": "bullhead_syb_m",
+   "in_project": true,
+   "zachet_g": 15.0,
+   "chat_g": 20.0,
+   "trophy_g": 45.0,
+   "rare_trophy_g": 55.0,
+   "minimal_g": 10.0,
+   "max_g": 59.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "c_nase": {
+   "name_zh": "大鼻软口鱼",
+   "name_ru": "Подуст",
+   "species_raw": "c_nase_m",
+   "in_project": true,
+   "zachet_g": 150.0,
+   "chat_g": null,
+   "trophy_g": 800.0,
+   "rare_trophy_g": 1300.0,
+   "minimal_g": 37.0,
+   "max_g": 1599.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Вьюнок",
+    "Белая",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "pollachius": {
+   "name_zh": "青鳕",
+   "name_ru": "Поллак",
+   "species_raw": "pollachius_m",
+   "in_project": true,
+   "zachet_g": 1100.0,
+   "chat_g": 1500.0,
+   "trophy_g": 11000,
+   "rare_trophy_g": 14000,
+   "minimal_g": 100.0,
+   "max_g": 17999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "c_herring": {
+   "name_zh": "里海西鲱",
+   "name_ru": "Пузанок каспийский",
+   "species_raw": "c_herring_m",
+   "in_project": true,
+   "zachet_g": 60.0,
+   "chat_g": 80.0,
+   "trophy_g": 250.0,
+   "rare_trophy_g": 340.0,
+   "minimal_g": 20.0,
+   "max_g": 399.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "poutassou": {
+   "name_zh": "蓝鳕",
+   "name_ru": "Путассу северная",
+   "species_raw": "poutassou_m",
+   "in_project": true,
+   "zachet_g": 140.0,
+   "chat_g": 200.0,
+   "trophy_g": 900.0,
+   "rare_trophy_g": 1200.0,
+   "minimal_g": 50.0,
+   "max_g": 1499.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "crawfish": {
+   "name_zh": "河螯虾",
+   "name_ru": "Рак речной",
+   "species_raw": "crawfish_m",
+   "in_project": true,
+   "zachet_g": 70.0,
+   "chat_g": 100.0,
+   "trophy_g": 200.0,
+   "rare_trophy_g": 330.0,
+   "minimal_g": 40.0,
+   "max_g": 399.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Вьюнок",
+    "Белая",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "ripus": {
+   "name_zh": "拉多加白鲑",
+   "name_ru": "Рипус",
+   "species_raw": "ripus_m",
+   "in_project": true,
+   "zachet_g": 200.0,
+   "chat_g": 200.0,
+   "trophy_g": 1200.0,
+   "rare_trophy_g": 1700.0,
+   "minimal_g": 50.0,
+   "max_g": 1999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Ладожское",
+    "Архипелаг"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "a_sleeper": {
+   "name_zh": "葛氏鲈塘鳢",
+   "name_ru": "Ротан",
+   "species_raw": "a.sleeper_m",
+   "in_project": true,
+   "zachet_g": 80.0,
+   "chat_g": null,
+   "trophy_g": 400.0,
+   "rare_trophy_g": 700.0,
+   "minimal_g": 20.0,
+   "max_g": 799.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Комариное",
+    "Вьюнок",
+    "Острог",
+    "Медвежье",
+    "Волхов",
+    "Сура",
+    "Янтарное",
+    "Медное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "v_bream": {
+   "name_zh": "文鳊",
+   "name_ru": "Рыбец",
+   "species_raw": "v_bream_m",
+   "in_project": true,
+   "zachet_g": 300.0,
+   "chat_g": 900.0,
+   "trophy_g": 1500.0,
+   "rare_trophy_g": 2400.0,
+   "minimal_g": 50.0,
+   "max_g": 2999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Волхов",
+    "Сура",
+    "Ладожское",
+    "Архипелаг"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "vendace": {
+   "name_zh": "欧白鲑",
+   "name_ru": "Ряпушка",
+   "species_raw": "vendace_m",
+   "in_project": true,
+   "zachet_g": 80.0,
+   "chat_g": 120.0,
+   "trophy_g": 500.0,
+   "rare_trophy_g": 800.0,
+   "minimal_g": 50.0,
+   "max_g": 999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Куори",
+    "Волхов",
+    "Ладожское",
+    "Архипелаг"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "syb_vendace": {
+   "name_zh": "小白鮭",
+   "name_ru": "Ряпушка сибирская",
+   "species_raw": "syb_vendace_m",
+   "in_project": true,
+   "zachet_g": 120.0,
+   "chat_g": 130.0,
+   "trophy_g": 800.0,
+   "rare_trophy_g": 1100.0,
+   "minimal_g": 50.0,
+   "max_g": 1299.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "common_carp": {
+   "name_zh": "三花鲤鱼",
+   "name_ru": "Сазан",
+   "species_raw": "common_carp_m",
+   "in_project": true,
+   "zachet_g": 3000,
+   "chat_g": null,
+   "trophy_g": 25000,
+   "rare_trophy_g": 35000,
+   "minimal_g": 100.0,
+   "max_g": 49999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Донец",
+    "Сура",
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "coalfish": {
+   "name_zh": "绿青鳕",
+   "name_ru": "Сайда",
+   "species_raw": "coalfish_m",
+   "in_project": true,
+   "zachet_g": 1900.0,
+   "chat_g": 3000,
+   "trophy_g": 19000,
+   "rare_trophy_g": 25000,
+   "minimal_g": 250.0,
+   "max_g": 31999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "s_saurus": {
+   "name_zh": "竹刀鱼",
+   "name_ru": "Сайра атлантическая",
+   "species_raw": "s_saurus_m",
+   "in_project": true,
+   "zachet_g": 120.0,
+   "chat_g": 150.0,
+   "trophy_g": 600.0,
+   "rare_trophy_g": 750.0,
+   "minimal_g": 50.0,
+   "max_g": 999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "sardina_p": {
+   "name_zh": "沙丁鱼",
+   "name_ru": "Сардина европейская",
+   "species_raw": "sardina_p_m",
+   "in_project": true,
+   "zachet_g": 50.0,
+   "chat_g": 60.0,
+   "trophy_g": 180.0,
+   "rare_trophy_g": 240.0,
+   "minimal_g": 29.0,
+   "max_g": 299.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "st_sturgeon": {
+   "name_zh": "闪光鲟",
+   "name_ru": "Севрюга",
+   "species_raw": "st_sturgeon_m",
+   "in_project": true,
+   "zachet_g": 1000,
+   "chat_g": 16733.0,
+   "trophy_g": 50000,
+   "rare_trophy_g": 70000,
+   "minimal_g": 100.0,
+   "max_g": 87500.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "atl_herring": {
+   "name_zh": "大西洋鲱",
+   "name_ru": "Сельдь атлантическая",
+   "species_raw": "atl_herring_m",
+   "in_project": true,
+   "zachet_g": 150.0,
+   "chat_g": 180.0,
+   "trophy_g": 800.0,
+   "rare_trophy_g": 1000,
+   "minimal_g": 100.0,
+   "max_g": 1199.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "b_herring": {
+   "name_zh": "勃氏西鲱",
+   "name_ru": "Сельдь Бражникова",
+   "species_raw": "b_herring_m",
+   "in_project": true,
+   "zachet_g": 267.0,
+   "chat_g": 483.0,
+   "trophy_g": 700.0,
+   "rare_trophy_g": 1000,
+   "minimal_g": 50.0,
+   "max_g": 1199.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "k_herring": {
+   "name_zh": "黑背西鲱",
+   "name_ru": "Сельдь Кесслера",
+   "species_raw": "k_herring_m",
+   "in_project": true,
+   "zachet_g": 240.0,
+   "chat_g": 350.0,
+   "trophy_g": 1200.0,
+   "rare_trophy_g": 1700.0,
+   "minimal_g": 50.0,
+   "max_g": 1999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "cha_herring": {
+   "name_zh": "长体西鲱",
+   "name_ru": "Сельдь черноморская",
+   "species_raw": "cha_herring_m",
+   "in_project": true,
+   "zachet_g": 110.0,
+   "chat_g": null,
+   "trophy_g": 650.0,
+   "rare_trophy_g": 900.0,
+   "minimal_g": 30.0,
+   "max_g": 1099.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Донец"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "sig_valaam": {
+   "name_zh": "瓦拉姆白鲑",
+   "name_ru": "Сиг валаамский",
+   "species_raw": "sig_valaam_m",
+   "in_project": true,
+   "zachet_g": 300.0,
+   "chat_g": 400.0,
+   "trophy_g": 1500.0,
+   "rare_trophy_g": 2500.0,
+   "minimal_g": 100.0,
+   "max_g": 2999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Ладожское",
+    "Архипелаг"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "sig": {
+   "name_zh": "沃尔霍夫白鲑",
+   "name_ru": "Сиг волховский",
+   "species_raw": "sig_m",
+   "in_project": true,
+   "zachet_g": 887.0,
+   "chat_g": 2700.0,
+   "trophy_g": 4000,
+   "rare_trophy_g": 7000,
+   "minimal_g": 100.0,
+   "max_g": 8750.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Ладожское",
+    "Архипелаг"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "sig_vouksa": {
+   "name_zh": "武克希白鲑",
+   "name_ru": "Сиг вуоксинский",
+   "species_raw": "sig_vouksa_m",
+   "in_project": true,
+   "zachet_g": 350.0,
+   "chat_g": 600.0,
+   "trophy_g": 3000,
+   "rare_trophy_g": 5000,
+   "minimal_g": 100.0,
+   "max_g": 5999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Ладожское",
+    "Архипелаг"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "sig_kuor": {
+   "name_zh": "廓里湖白鲑",
+   "name_ru": "Сиг куорский",
+   "species_raw": "sig_kuor_m",
+   "in_project": true,
+   "zachet_g": 350.0,
+   "chat_g": 1925.0,
+   "trophy_g": 3500.0,
+   "rare_trophy_g": 5000,
+   "minimal_g": 100.0,
+   "max_g": 5999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Куори"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "sig_o_l": {
+   "name_zh": "拉多加湖湖泊白鲑",
+   "name_ru": "Сиг ладожский озёрный",
+   "species_raw": "sig_o_l_m",
+   "in_project": true,
+   "zachet_g": 200.0,
+   "chat_g": 1500.0,
+   "trophy_g": 3000,
+   "rare_trophy_g": 4000,
+   "minimal_g": 100.0,
+   "max_g": 4999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Архипелаг"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "sig_ostr": {
+   "name_zh": "奥斯特罗格白鲑",
+   "name_ru": "Сиг острожский",
+   "species_raw": "sig_ostr_m",
+   "in_project": true,
+   "zachet_g": 200.0,
+   "chat_g": 1600.0,
+   "trophy_g": 3000,
+   "rare_trophy_g": 4000,
+   "minimal_g": 100.0,
+   "max_g": 5000,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Острог"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "sv_sig": {
+   "name_zh": "斯维里河白鲑",
+   "name_ru": "Сиг свирский",
+   "species_raw": "sv_sig_m",
+   "in_project": true,
+   "zachet_g": 1233.0,
+   "chat_g": 2367.0,
+   "trophy_g": 3500.0,
+   "rare_trophy_g": 5000,
+   "minimal_g": 100.0,
+   "max_g": 5999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Архипелаг"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "sig_black": {
+   "name_zh": "黑白鲑",
+   "name_ru": "Сиг чёрный",
+   "species_raw": "sig_black_m",
+   "in_project": true,
+   "zachet_g": 400.0,
+   "chat_g": 600.0,
+   "trophy_g": 3500.0,
+   "rare_trophy_g": 5000,
+   "minimal_g": 100.0,
+   "max_g": 5629.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Архипелаг"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "sig_ludoga": {
+   "name_zh": "莱芒湖白鲑",
+   "name_ru": "Сиг-лудога",
+   "species_raw": "sig_ludoga_m",
+   "in_project": true,
+   "zachet_g": 350.0,
+   "chat_g": 600.0,
+   "trophy_g": 3000,
+   "rare_trophy_g": 5000,
+   "minimal_g": 100.0,
+   "max_g": 5999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Ладожское",
+    "Архипелаг"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "sig_p": {
+   "name_zh": "驼背白鲑",
+   "name_ru": "Сиг-пыжьян",
+   "species_raw": "sig_p_m",
+   "in_project": true,
+   "zachet_g": 500.0,
+   "chat_g": 700.0,
+   "trophy_g": 4500.0,
+   "rare_trophy_g": 6000,
+   "minimal_g": 100.0,
+   "max_g": 6999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Белая",
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "onkor_m": {
+   "name_zh": "马苏鱼",
+   "name_ru": "Сима",
+   "species_raw": "onkor_m_m",
+   "in_project": true,
+   "zachet_g": 500.0,
+   "chat_g": 1000,
+   "trophy_g": 6500.0,
+   "rare_trophy_g": 8000,
+   "minimal_g": 500.0,
+   "max_g": 10999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "onkor_mg": {
+   "name_zh": "马苏大麻哈鱼",
+   "name_ru": "Сима жилая",
+   "species_raw": "onkor_mg_m",
+   "in_project": true,
+   "zachet_g": 600.0,
+   "chat_g": 800.0,
+   "trophy_g": 5000,
+   "rare_trophy_g": 6500.0,
+   "minimal_g": 200.0,
+   "max_g": 7999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "b_bream": {
+   "name_zh": "上口欧鳊",
+   "name_ru": "Синец",
+   "species_raw": "b_bream_m",
+   "in_project": true,
+   "zachet_g": 130.0,
+   "chat_g": null,
+   "trophy_g": 750.0,
+   "rare_trophy_g": 1100.0,
+   "minimal_g": 30.0,
+   "max_g": 1299.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Вьюнок",
+    "Волхов",
+    "Сура",
+    "Ладожское",
+    "Архипелаг",
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "ambl_r": {
+   "name_zh": "钝头鳐",
+   "name_ru": "Скат колючий",
+   "species_raw": "ambl_r_m",
+   "in_project": true,
+   "zachet_g": 1000,
+   "chat_g": 6000,
+   "trophy_g": 11000,
+   "rare_trophy_g": 14000,
+   "minimal_g": 900.0,
+   "max_g": 17999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "ambl_h": {
+   "name_zh": "极北鳐",
+   "name_ru": "Скат полярный",
+   "species_raw": "ambl_h_m",
+   "in_project": true,
+   "zachet_g": 600.0,
+   "chat_g": 1400.0,
+   "trophy_g": 8000,
+   "rare_trophy_g": 10000,
+   "minimal_g": 540.0,
+   "max_g": 12999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "resfish": {
+   "name_zh": "小冠太阳鱼",
+   "name_ru": "Солнечник красноухий",
+   "species_raw": "resfish_m",
+   "in_project": true,
+   "zachet_g": 230.0,
+   "chat_g": null,
+   "trophy_g": 1700.0,
+   "rare_trophy_g": 2300.0,
+   "minimal_g": 50.0,
+   "max_g": 2899.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Лосиное"
+   ],
+   "bait_min_kg": 0.05,
+   "bait_max_kg": 0.08
+  },
+  "b_gill": {
+   "name_zh": "蓝鳃太阳鱼",
+   "name_ru": "Солнечник синежаберный",
+   "species_raw": "b_gill_m",
+   "in_project": true,
+   "zachet_g": 200.0,
+   "chat_g": 220.0,
+   "trophy_g": 1200.0,
+   "rare_trophy_g": 1700.0,
+   "minimal_g": 50.0,
+   "max_g": 2199.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Лосиное"
+   ],
+   "bait_min_kg": 0.05,
+   "bait_max_kg": 0.08
+  },
+  "w_catfish": {
+   "name_zh": "欧鲇",
+   "name_ru": "Сом",
+   "species_raw": "w_catfish_m",
+   "in_project": true,
+   "zachet_g": 1000,
+   "chat_g": 16000,
+   "trophy_g": 100000,
+   "rare_trophy_g": 200000,
+   "minimal_g": 200.0,
+   "max_g": 250000,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Комариное",
+    "Вьюнок",
+    "Острог",
+    "Белая",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ладожское",
+    "Янтарное",
+    "Архипелаг",
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "w_catfish_a": {
+   "name_zh": "白化鲇鱼",
+   "name_ru": "Сом альбинос",
+   "species_raw": "w_catfish_a_m",
+   "in_project": true,
+   "zachet_g": 1000,
+   "chat_g": 16000,
+   "trophy_g": 100000,
+   "rare_trophy_g": 200000,
+   "minimal_g": 200.0,
+   "max_g": 250000,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "a_catfish": {
+   "name_zh": "花鲶",
+   "name_ru": "Сом амурский",
+   "species_raw": "a_catfish_m",
+   "in_project": true,
+   "zachet_g": 600.0,
+   "chat_g": 1000,
+   "trophy_g": 5000,
+   "rare_trophy_g": 7000,
+   "minimal_g": 100.0,
+   "max_g": 7999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "ch_catfish": {
+   "name_zh": "斑点叉尾鮰",
+   "name_ru": "Сомик канальный",
+   "species_raw": "ch_catfish_m",
+   "in_project": true,
+   "zachet_g": 1200.0,
+   "chat_g": null,
+   "trophy_g": 14000,
+   "rare_trophy_g": 20000,
+   "minimal_g": 100.0,
+   "max_g": 25999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Лосиное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "fhcatfish": {
+   "name_zh": "铲鮰",
+   "name_ru": "Сомик оливковый",
+   "species_raw": "fhcatfish_m",
+   "in_project": true,
+   "zachet_g": 1500.0,
+   "chat_g": 2000,
+   "trophy_g": 30000,
+   "rare_trophy_g": 45000,
+   "minimal_g": 200.0,
+   "max_g": 59999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Лосиное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "sterlet": {
+   "name_zh": "小体鲟",
+   "name_ru": "Стерлядь",
+   "species_raw": "sterlet_m",
+   "in_project": true,
+   "zachet_g": 1000,
+   "chat_g": 1900.0,
+   "trophy_g": 9000,
+   "rare_trophy_g": 14000,
+   "minimal_g": 100.0,
+   "max_g": 16999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Белая",
+    "Сура",
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "syb_sterlet": {
+   "name_zh": "西伯利亚小体鲟",
+   "name_ru": "Стерлядь сибирская",
+   "species_raw": "syb_sterlet_m",
+   "in_project": true,
+   "zachet_g": 1000,
+   "chat_g": 1900.0,
+   "trophy_g": 9000,
+   "rare_trophy_g": 14000,
+   "minimal_g": 100.0,
+   "max_g": 17999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "e_pikeperch": {
+   "name_zh": "梭鲈鱼",
+   "name_ru": "Судак",
+   "species_raw": "e.pikeperch_m",
+   "in_project": true,
+   "zachet_g": 1500.0,
+   "chat_g": null,
+   "trophy_g": 8000,
+   "rare_trophy_g": 12000,
+   "minimal_g": 100.0,
+   "max_g": 15999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Вьюнок",
+    "Белая",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ладожское",
+    "Архипелаг",
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "walleye": {
+   "name_zh": "玻璃梭鲈",
+   "name_ru": "Судак светлопёрый",
+   "species_raw": "walleye_m",
+   "in_project": true,
+   "zachet_g": 700.0,
+   "chat_g": 800.0,
+   "trophy_g": 7000,
+   "rare_trophy_g": 9000,
+   "minimal_g": 100.0,
+   "max_g": 11250.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Лосиное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "taimen": {
+   "name_zh": "哲罗鱼",
+   "name_ru": "Таймень",
+   "species_raw": "taimen_m",
+   "in_project": true,
+   "zachet_g": 500.0,
+   "chat_g": 7000,
+   "trophy_g": 50000,
+   "rare_trophy_g": 80000,
+   "minimal_g": 100.0,
+   "max_g": 99999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Белая",
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "taran": {
+   "name_zh": "亚速海拟鲤",
+   "name_ru": "Тарань",
+   "species_raw": "taran_m",
+   "in_project": true,
+   "zachet_g": 200.0,
+   "chat_g": 250.0,
+   "trophy_g": 1300.0,
+   "rare_trophy_g": 1800.0,
+   "minimal_g": 50.0,
+   "max_g": 1999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Донец"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "s_carp": {
+   "name_zh": "鲢鱼",
+   "name_ru": "Толстолобик белый",
+   "species_raw": "s_carp_m",
+   "in_project": true,
+   "zachet_g": 1550.0,
+   "chat_g": 3000,
+   "trophy_g": 25000,
+   "rare_trophy_g": 40000,
+   "minimal_g": 100.0,
+   "max_g": 49999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Сура",
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "bh_carp": {
+   "name_zh": "鳙鱼",
+   "name_ru": "Толстолобик пёстрый",
+   "species_raw": "bh_carp_m",
+   "in_project": true,
+   "zachet_g": 3000,
+   "chat_g": 4000,
+   "trophy_g": 30000,
+   "rare_trophy_g": 45000,
+   "minimal_g": 100.0,
+   "max_g": 59999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Сура",
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "atl_cod": {
+   "name_zh": "大西洋鳕",
+   "name_ru": "Треска атлантическая",
+   "species_raw": "atl_cod_m",
+   "in_project": true,
+   "zachet_g": 3000,
+   "chat_g": 7000,
+   "trophy_g": 50000,
+   "rare_trophy_g": 65000,
+   "minimal_g": 300.0,
+   "max_g": 99999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "tugun": {
+   "name_zh": "图冈白鲑",
+   "name_ru": "Тугун",
+   "species_raw": "tugun_m",
+   "in_project": true,
+   "zachet_g": 20.0,
+   "chat_g": 22.0,
+   "trophy_g": 60.0,
+   "rare_trophy_g": 70.0,
+   "minimal_g": 10.0,
+   "max_g": 79.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "thynnus_t": {
+   "name_zh": "北方蓝鳍金枪鱼",
+   "name_ru": "Тунец голубой",
+   "species_raw": "thynnus_t_m",
+   "in_project": true,
+   "zachet_g": 5000,
+   "chat_g": 20000,
+   "trophy_g": 250000,
+   "rare_trophy_g": 400000,
+   "minimal_g": 5000,
+   "max_g": 500000,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "tiulka": {
+   "name_zh": "棱鲱",
+   "name_ru": "Тюлька черноморская",
+   "species_raw": "tiulka_m",
+   "in_project": true,
+   "zachet_g": 15.0,
+   "chat_g": 16.0,
+   "trophy_g": 24.0,
+   "rare_trophy_g": 28.0,
+   "minimal_g": 10.0,
+   "max_g": 29.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Донец"
+   ],
+   "bait_min_kg": 0.017,
+   "bait_max_kg": 0.03
+  },
+  "turbot": {
+   "name_zh": "大菱鲆",
+   "name_ru": "Тюрбо",
+   "species_raw": "turbot_m",
+   "in_project": true,
+   "zachet_g": 1300.0,
+   "chat_g": 2500.0,
+   "trophy_g": 14000,
+   "rare_trophy_g": 18000,
+   "minimal_g": 300.0,
+   "max_g": 24999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "b_scabbardfish": {
+   "name_zh": "黑等鳍叉尾带鱼",
+   "name_ru": "Угольщик обыкновенный",
+   "species_raw": "b_scabbardfish_m",
+   "in_project": true,
+   "zachet_g": 1567.0,
+   "chat_g": 3033.0,
+   "trophy_g": 4500.0,
+   "rare_trophy_g": 5500.0,
+   "minimal_g": 100.0,
+   "max_g": 6875.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "eel": {
+   "name_zh": "鳗鱼",
+   "name_ru": "Угорь",
+   "species_raw": "eel_m",
+   "in_project": true,
+   "zachet_g": 500.0,
+   "chat_g": 1200.0,
+   "trophy_g": 4000,
+   "rare_trophy_g": 7500.0,
+   "minimal_g": 150.0,
+   "max_g": 8999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Острог",
+    "Волхов",
+    "Сура",
+    "Ладожское",
+    "Янтарное",
+    "Архипелаг"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "c_bleak": {
+   "name_zh": "欧鲌",
+   "name_ru": "Уклейка",
+   "species_raw": "c_bleak_m",
+   "in_project": true,
+   "zachet_g": 35.0,
+   "chat_g": 36.0,
+   "trophy_g": 110.0,
+   "rare_trophy_g": 160.0,
+   "minimal_g": 20.0,
+   "max_g": 199.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Комариное",
+    "Вьюнок",
+    "Острог",
+    "Белая",
+    "Медвежье",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ладожское",
+    "Янтарное",
+    "Архипелаг",
+    "Ахтуба",
+    "Медное"
+   ],
+   "bait_min_kg": 0.04,
+   "bait_max_kg": 0.07
+  },
+  "alb_barbel": {
+   "name_zh": "白化鲃鱼",
+   "name_ru": "Усач альбинос",
+   "species_raw": "alb_barbel_m",
+   "in_project": true,
+   "zachet_g": 2733.0,
+   "chat_g": 5367.0,
+   "trophy_g": 8000,
+   "rare_trophy_g": 12000,
+   "minimal_g": 100.0,
+   "max_g": 14999.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Медвежье"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "sh_barbel": {
+   "name_zh": "短头梭鲃",
+   "name_ru": "Усач короткоголовый",
+   "species_raw": "sh_barbel_m",
+   "in_project": true,
+   "zachet_g": 515.0,
+   "chat_g": 2100.0,
+   "trophy_g": 13000,
+   "rare_trophy_g": 18000,
+   "minimal_g": 100.0,
+   "max_g": 20999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "c_barbel": {
+   "name_zh": "鲃",
+   "name_ru": "Усач обыкновенный",
+   "species_raw": "c_barbel_m",
+   "in_project": true,
+   "zachet_g": 1200.0,
+   "chat_g": 1500.0,
+   "trophy_g": 8000,
+   "rare_trophy_g": 12000,
+   "minimal_g": 100.0,
+   "max_g": 14999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Медвежье",
+    "Янтарное",
+    "Медное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "ostrea_ed": {
+   "name_zh": "牡蛎",
+   "name_ru": "Устрица съедобная",
+   "species_raw": "ostrea_ed_m",
+   "in_project": true,
+   "zachet_g": 70.0,
+   "chat_g": 80.0,
+   "trophy_g": 300.0,
+   "rare_trophy_g": 370.0,
+   "minimal_g": 50.0,
+   "max_g": 499.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "gc_smelt": {
+   "name_zh": "湖鳟鱼",
+   "name_ru": "Форель озерная",
+   "species_raw": "gc_smelt_m",
+   "in_project": true,
+   "zachet_g": 1000,
+   "chat_g": 1599.0,
+   "trophy_g": 10000,
+   "rare_trophy_g": 15000,
+   "minimal_g": 100.0,
+   "max_g": 17999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Куори",
+    "Ладожское",
+    "Архипелаг"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "riv_rb_trout": {
+   "name_zh": "虹鳟",
+   "name_ru": "Форель радужная",
+   "species_raw": "riv_rb_trout_m",
+   "in_project": true,
+   "zachet_g": 500.0,
+   "chat_g": 1600.0,
+   "trophy_g": 10000,
+   "rare_trophy_g": 13000,
+   "minimal_g": 100.0,
+   "max_g": 16250.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Куори"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "riv_brown_trout": {
+   "name_zh": "鳟鱼",
+   "name_ru": "Форель ручьевая",
+   "species_raw": "riv_brown_trout_m",
+   "in_project": true,
+   "zachet_g": 400.0,
+   "chat_g": 500.0,
+   "trophy_g": 3000,
+   "rare_trophy_g": 5000,
+   "minimal_g": 50.0,
+   "max_g": 6999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Белая",
+    "Куори",
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "sevan_trout": {
+   "name_zh": "塞凡湖鳟",
+   "name_ru": "Форель севанская",
+   "species_raw": "sevan_trout_m",
+   "in_project": true,
+   "zachet_g": 600.0,
+   "chat_g": 1600.0,
+   "trophy_g": 9000,
+   "rare_trophy_g": 15000,
+   "minimal_g": 100.0,
+   "max_g": 17999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Куори"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "os_grayling": {
+   "name_zh": "东西伯利亚茴鱼",
+   "name_ru": "Хариус восточносибирский",
+   "species_raw": "os_grayling_m",
+   "in_project": true,
+   "zachet_g": 301.0,
+   "chat_g": 311.0,
+   "trophy_g": 2000,
+   "rare_trophy_g": 2500.0,
+   "minimal_g": 80.0,
+   "max_g": 2999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Тунгуска",
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "a_grayling": {
+   "name_zh": "茴鱼",
+   "name_ru": "Хариус европейский",
+   "species_raw": "a_grayling_m",
+   "in_project": true,
+   "zachet_g": 400.0,
+   "chat_g": 800.0,
+   "trophy_g": 3200.0,
+   "rare_trophy_g": 5500.0,
+   "minimal_g": 80.0,
+   "max_g": 5999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Белая",
+    "Куори",
+    "Ладожское",
+    "Архипелаг"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "zs_grayling": {
+   "name_zh": "北极茴鱼",
+   "name_ru": "Хариус западносибирский",
+   "species_raw": "zs_grayling_m",
+   "in_project": true,
+   "zachet_g": 300.0,
+   "chat_g": null,
+   "trophy_g": 2000,
+   "rare_trophy_g": 2500.0,
+   "minimal_g": 80.0,
+   "max_g": 2999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Белая",
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "chimaera": {
+   "name_zh": "大西洋银鲛",
+   "name_ru": "Химера европейская",
+   "species_raw": "chimaera_m",
+   "in_project": true,
+   "zachet_g": 700.0,
+   "chat_g": 1100.0,
+   "trophy_g": 1500.0,
+   "rare_trophy_g": 1875.0,
+   "minimal_g": 300.0,
+   "max_g": 2344.0,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "centroloph_n": {
+   "name_zh": "黑长鲳",
+   "name_ru": "Центролоф чёрный",
+   "species_raw": "centroloph_n_m",
+   "in_project": true,
+   "zachet_g": 800.0,
+   "chat_g": 4000,
+   "trophy_g": 24000,
+   "rare_trophy_g": 29000,
+   "minimal_g": 720.0,
+   "max_g": 39999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Норвежское море"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "chavycha": {
+   "name_zh": "大鳞麻哈鱼",
+   "name_ru": "Чавыча",
+   "species_raw": "chavycha_m",
+   "in_project": true,
+   "zachet_g": 10000,
+   "chat_g": 12000,
+   "trophy_g": 40000,
+   "rare_trophy_g": 60000,
+   "minimal_g": 10000,
+   "max_g": 69999.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "sabrefish": {
+   "name_zh": "欧飘鱼",
+   "name_ru": "Чехонь",
+   "species_raw": "sabrefish_m",
+   "in_project": true,
+   "zachet_g": 220.0,
+   "chat_g": 250.0,
+   "trophy_g": 1500.0,
+   "rare_trophy_g": 2000,
+   "minimal_g": 50.0,
+   "max_g": 2499.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Донец",
+    "Сура",
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "chir": {
+   "name_zh": "宽鼻白鲑",
+   "name_ru": "Чир",
+   "species_raw": "chir_m",
+   "in_project": true,
+   "zachet_g": 800.0,
+   "chat_g": 1000,
+   "trophy_g": 7000,
+   "rare_trophy_g": 10000,
+   "minimal_g": 100.0,
+   "max_g": 11999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "chukuchan": {
+   "name_zh": "亚口鱼",
+   "name_ru": "Чукучан",
+   "species_raw": "chukuchan_m",
+   "in_project": true,
+   "zachet_g": 250.0,
+   "chat_g": 400.0,
+   "trophy_g": 1800.0,
+   "rare_trophy_g": 2200.0,
+   "minimal_g": 100.0,
+   "max_g": 2499.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Яма"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "shemaya": {
+   "name_zh": "拟鲌",
+   "name_ru": "Шемая каспийская",
+   "species_raw": "shemaya_m",
+   "in_project": true,
+   "zachet_g": 110.0,
+   "chat_g": 200.0,
+   "trophy_g": 600.0,
+   "rare_trophy_g": 900.0,
+   "minimal_g": 30.0,
+   "max_g": 1099.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "shemaya_cha": {
+   "name_zh": "黑海欧白鱼",
+   "name_ru": "Шемая черноморская",
+   "species_raw": "shemaya_cha_m",
+   "in_project": true,
+   "zachet_g": 75.0,
+   "chat_g": 90.0,
+   "trophy_g": 500.0,
+   "rare_trophy_g": 700.0,
+   "minimal_g": 30.0,
+   "max_g": 799.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Донец"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "osetr_ship": {
+   "name_zh": "裸腹鲟",
+   "name_ru": "Шип",
+   "species_raw": "osetr_ship_m",
+   "in_project": true,
+   "zachet_g": 5050.0,
+   "chat_g": 10000,
+   "trophy_g": 50000,
+   "rare_trophy_g": 70000,
+   "minimal_g": 100.0,
+   "max_g": 87500.0,
+   "rarity_ru": "Редкий вид",
+   "waters_ru": [
+    "Ахтуба"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "n_pike": {
+   "name_zh": "常见狗鱼",
+   "name_ru": "Щука обыкновенная",
+   "species_raw": "n.pike_m",
+   "in_project": true,
+   "zachet_g": 750.0,
+   "chat_g": 2000,
+   "trophy_g": 12000,
+   "rare_trophy_g": 20000,
+   "minimal_g": 100.0,
+   "max_g": 29999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Комариное",
+    "Вьюнок",
+    "Острог",
+    "Белая",
+    "Куори",
+    "Медвежье",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ладожское",
+    "Янтарное",
+    "Архипелаг",
+    "Ахтуба",
+    "Медное",
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "agar": {
+   "name_zh": "鳄雀鳝",
+   "name_ru": "Щука панцирная",
+   "species_raw": "agar_m",
+   "in_project": true,
+   "zachet_g": 23667.0,
+   "chat_g": 46833.0,
+   "trophy_g": 70000,
+   "rare_trophy_g": 100000,
+   "minimal_g": 500.0,
+   "max_g": 125000,
+   "rarity_ru": "Редчайший вид",
+   "waters_ru": [
+    "Лосиное"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  },
+  "s_orfe": {
+   "name_zh": "圆腹雅罗鱼",
+   "name_ru": "Язь",
+   "species_raw": "s.orfe_m",
+   "in_project": true,
+   "zachet_g": 500.0,
+   "chat_g": 650.0,
+   "trophy_g": 4000,
+   "rare_trophy_g": 6500.0,
+   "minimal_g": 100.0,
+   "max_g": 7999.0,
+   "rarity_ru": "Обычный",
+   "waters_ru": [
+    "Комариное",
+    "Вьюнок",
+    "Острог",
+    "Белая",
+    "Куори",
+    "Медвежье",
+    "Волхов",
+    "Донец",
+    "Сура",
+    "Ладожское",
+    "Янтарное",
+    "Архипелаг",
+    "Ахтуба",
+    "Медное",
+    "Тунгуска"
+   ],
+   "bait_min_kg": null,
+   "bait_max_kg": null
+  }
+ },
+ "corrections": {
+  "ripus": {
+   "field": "chat_g",
+   "scraped": 700.0,
+   "corrected": 200.0,
+   "basis": "本地鱼获实测：ripus 的等级边界落在 (170,302]，站点 chat 值与该鱼种自身服务端等级矛盾"
+  },
+  "vjun": {
+   "field": "chat_g",
+   "scraped": 80.0,
+   "corrected": 50.0,
+   "basis": "本地鱼获实测：vjun 的等级边界落在 (48,54]，站点 chat 值与该鱼种自身服务端等级矛盾"
+  },
+  "lamna_n": {
+   "field": "rare_trophy_g",
+   "scraped": 200000.0,
+   "corrected": 190000.0,
+   "basis": "玩家反馈：鼠鲨 190kg 即上蓝（◆），站点 200kg 偏高"
+  }
+ }
+}

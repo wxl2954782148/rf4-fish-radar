@@ -1,0 +1,502 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-20 12:39:54",
+  "fish": {
+    "锯齿鲨": {
+      "name": "锯齿鲨",
+      "key": "pristiophorus_cirratus",
+      "zachet_g": 300,
+      "trophy_g": 2500,
+      "rare_trophy_g": 3500,
+      "rarity": "罕见"
+    },
+    "虎鲸": {
+      "name": "虎鲸",
+      "key": "o_orca",
+      "zachet_g": 4000000,
+      "trophy_g": 4500000,
+      "rare_trophy_g": 6900000,
+      "rarity": "罕见"
+    },
+    "翻车鲀": {
+      "name": "翻车鲀",
+      "key": "mola_mola",
+      "zachet_g": 0,
+      "trophy_g": 800000,
+      "rare_trophy_g": 1200000,
+      "rarity": "罕见"
+    },
+    "双髻鲨": {
+      "name": "双髻鲨",
+      "key": "sphyrna_lewini",
+      "zachet_g": 50000,
+      "trophy_g": 100000,
+      "rare_trophy_g": 150000,
+      "rarity": "罕见"
+    },
+    "座头鲸": {
+      "name": "座头鲸",
+      "key": "m_novaeangliae",
+      "zachet_g": 0,
+      "trophy_g": 15000000,
+      "rare_trophy_g": 30000000,
+      "rarity": "罕见"
+    },
+    "蝠鲼": {
+      "name": "蝠鲼",
+      "key": "mobula_birostris",
+      "zachet_g": 300000,
+      "trophy_g": 1500000,
+      "rare_trophy_g": 2200000,
+      "rarity": "罕见"
+    },
+    "鲸鲨": {
+      "name": "鲸鲨",
+      "key": "rhincodon_typus",
+      "zachet_g": 50000,
+      "trophy_g": 1300000,
+      "rare_trophy_g": 2500000,
+      "rarity": "罕见"
+    },
+    "赤眼鳟": {
+      "name": "赤眼鳟",
+      "key": "squaliobarbus_curriculus",
+      "zachet_g": 180,
+      "trophy_g": 850,
+      "rare_trophy_g": 1250,
+      "rarity": ""
+    },
+    "淡水红鲳鱼": {
+      "name": "淡水红鲳鱼",
+      "key": "piaractus_brachypomus",
+      "zachet_g": 1000,
+      "trophy_g": 13000,
+      "rare_trophy_g": 19000,
+      "rarity": "稀有"
+    },
+    "蒙古红鲌": {
+      "name": "蒙古红鲌",
+      "key": "chanodichthys_mongolicus",
+      "zachet_g": 350,
+      "trophy_g": 2000,
+      "rare_trophy_g": 3000,
+      "rarity": "稀有"
+    },
+    "攀鲈鱼": {
+      "name": "攀鲈鱼",
+      "key": "anabas_testudineus",
+      "zachet_g": 45,
+      "trophy_g": 200,
+      "rare_trophy_g": 300,
+      "rarity": ""
+    },
+    "翘嘴鲌": {
+      "name": "翘嘴鲌",
+      "key": "culter_alburnus",
+      "zachet_g": 600,
+      "trophy_g": 6500,
+      "rare_trophy_g": 10000,
+      "rarity": ""
+    },
+    "黑鱼": {
+      "name": "黑鱼",
+      "key": "channa_argus",
+      "zachet_g": 600,
+      "trophy_g": 5000,
+      "rare_trophy_g": 7500,
+      "rarity": ""
+    },
+    "白条": {
+      "name": "白条",
+      "key": "hemiculter_leucisculus",
+      "zachet_g": 25,
+      "trophy_g": 120,
+      "rare_trophy_g": 180,
+      "rarity": ""
+    },
+    "麦穗鱼": {
+      "name": "麦穗鱼",
+      "key": "pseudorasbora_parva",
+      "zachet_g": 5,
+      "trophy_g": 12,
+      "rare_trophy_g": 19,
+      "rarity": ""
+    },
+    "金龙鱼": {
+      "name": "金龙鱼",
+      "key": "scleropages_formosus_gold",
+      "zachet_g": 800,
+      "trophy_g": 3500,
+      "rare_trophy_g": 8500,
+      "rarity": ""
+    },
+    "青梢红鲌": {
+      "name": "青梢红鲌",
+      "key": "chanodichthys_dabryi",
+      "zachet_g": 100,
+      "trophy_g": 500,
+      "rare_trophy_g": 750,
+      "rarity": ""
+    },
+    "太阳鱼": {
+      "name": "太阳鱼",
+      "key": "lepomis",
+      "zachet_g": 120,
+      "trophy_g": 1100,
+      "rare_trophy_g": 1650,
+      "rarity": ""
+    },
+    "七星鲈": {
+      "name": "七星鲈",
+      "key": "lateolabrax_maculatus",
+      "zachet_g": 550,
+      "trophy_g": 4500,
+      "rare_trophy_g": 6800,
+      "rarity": "稀有"
+    },
+    "银龙鱼": {
+      "name": "银龙鱼",
+      "key": "osteoglossum_bicirrhosum",
+      "zachet_g": 800,
+      "trophy_g": 3300,
+      "rare_trophy_g": 5000,
+      "rarity": "罕见"
+    },
+    "虹鳟": {
+      "name": "虹鳟",
+      "key": "oncorhynchus_mykiss",
+      "zachet_g": 800,
+      "trophy_g": 12500,
+      "rare_trophy_g": 19000,
+      "rarity": "稀有"
+    },
+    "军鱼": {
+      "name": "军鱼",
+      "key": "spinibarbus_hollandi",
+      "zachet_g": 450,
+      "trophy_g": 3000,
+      "rare_trophy_g": 4600,
+      "rarity": "稀有"
+    },
+    "鳙鱼（花链）": {
+      "name": "鳙鱼（花链）",
+      "key": "hypophthalmichthys_nobilis",
+      "zachet_g": 2500,
+      "trophy_g": 38000,
+      "rare_trophy_g": 58000,
+      "rarity": ""
+    },
+    "草鱼": {
+      "name": "草鱼",
+      "key": "ctenopharyngodon_idella",
+      "zachet_g": 2000,
+      "trophy_g": 25000,
+      "rare_trophy_g": 36000,
+      "rarity": ""
+    },
+    "白鲢（）": {
+      "name": "白鲢（）",
+      "key": "hypophthalmichthys_molitrix",
+      "zachet_g": 2000,
+      "trophy_g": 25000,
+      "rare_trophy_g": 38000,
+      "rarity": ""
+    },
+    "狗鱼": {
+      "name": "狗鱼",
+      "key": "esox_reichertii",
+      "zachet_g": 900,
+      "trophy_g": 10000,
+      "rare_trophy_g": 15000,
+      "rarity": "稀有"
+    },
+    "鳡鱼": {
+      "name": "鳡鱼",
+      "key": "elopichthys_bambusa",
+      "zachet_g": 2500,
+      "trophy_g": 30000,
+      "rare_trophy_g": 46000,
+      "rarity": "罕见"
+    },
+    "南方大口鲇": {
+      "name": "南方大口鲇",
+      "key": "silurus_meridionalis",
+      "zachet_g": 2500,
+      "trophy_g": 25000,
+      "rare_trophy_g": 38000,
+      "rarity": "稀有"
+    },
+    "鳄雀鳝": {
+      "name": "鳄雀鳝",
+      "key": "atractosteus_spatula",
+      "zachet_g": 5000,
+      "trophy_g": 75000,
+      "rare_trophy_g": 112000,
+      "rarity": "罕见"
+    },
+    "斑点叉尾": {
+      "name": "斑点叉尾",
+      "key": "ictalurus_punctatus",
+      "zachet_g": 1200,
+      "trophy_g": 14000,
+      "rare_trophy_g": 20000,
+      "rarity": ""
+    },
+    "短头亮鲃": {
+      "name": "短头亮鲃",
+      "key": "luciobarbus_brachycephalus",
+      "zachet_g": 1200,
+      "trophy_g": 12000,
+      "rare_trophy_g": 17500,
+      "rarity": "稀有"
+    },
+    "罗非鱼": {
+      "name": "罗非鱼",
+      "key": "oreochromis",
+      "zachet_g": 350,
+      "trophy_g": 3000,
+      "rare_trophy_g": 4600,
+      "rarity": ""
+    },
+    "丁桂鱼": {
+      "name": "丁桂鱼",
+      "key": "tinca_tinca",
+      "zachet_g": 450,
+      "trophy_g": 4000,
+      "rare_trophy_g": 6000,
+      "rarity": "稀有"
+    },
+    "黄辣丁（黄颡鱼）": {
+      "name": "黄辣丁（黄颡鱼）",
+      "key": "tachysurus_fulvidraco",
+      "zachet_g": 60,
+      "trophy_g": 220,
+      "rare_trophy_g": 320,
+      "rarity": ""
+    },
+    "沙鳢鱼": {
+      "name": "沙鳢鱼",
+      "key": "odontobutis",
+      "zachet_g": 30,
+      "trophy_g": 130,
+      "rare_trophy_g": 190,
+      "rarity": "罕见"
+    },
+    "鲮鱼": {
+      "name": "鲮鱼",
+      "key": "cirrhinus_molitorella",
+      "zachet_g": 150,
+      "trophy_g": 780,
+      "rare_trophy_g": 1150,
+      "rarity": ""
+    },
+    "鳊鱼": {
+      "name": "鳊鱼",
+      "key": "parabramis_pekinensis",
+      "zachet_g": 350,
+      "trophy_g": 2100,
+      "rare_trophy_g": 3200,
+      "rarity": ""
+    },
+    "鲫鱼（银鲫鱼）": {
+      "name": "鲫鱼（银鲫鱼）",
+      "key": "carassius_silver",
+      "zachet_g": 250,
+      "trophy_g": 2400,
+      "rare_trophy_g": 3600,
+      "rarity": ""
+    },
+    "金鲫鱼": {
+      "name": "金鲫鱼",
+      "key": "carassius_auratus_gold",
+      "zachet_g": 180,
+      "trophy_g": 1600,
+      "rare_trophy_g": 2400,
+      "rarity": ""
+    },
+    "武昌鱼": {
+      "name": "武昌鱼",
+      "key": "megalobrama_amblycephala",
+      "zachet_g": 350,
+      "trophy_g": 3000,
+      "rare_trophy_g": 4500,
+      "rarity": ""
+    },
+    "笋壳鱼": {
+      "name": "笋壳鱼",
+      "key": "oxyeleotris_marmorata",
+      "zachet_g": 450,
+      "trophy_g": 3600,
+      "rare_trophy_g": 5500,
+      "rarity": "罕见"
+    },
+    "香鱼": {
+      "name": "香鱼",
+      "key": "plecoglossus_altivelis",
+      "zachet_g": 50,
+      "trophy_g": 260,
+      "rare_trophy_g": 380,
+      "rarity": "罕见"
+    },
+    "胖鳜鱼": {
+      "name": "胖鳜鱼",
+      "key": "siniperca_fullbody",
+      "zachet_g": 500,
+      "trophy_g": 4200,
+      "rare_trophy_g": 6200,
+      "rarity": "稀有"
+    },
+    "鲤鱼": {
+      "name": "鲤鱼",
+      "key": "cyprinus_carpio",
+      "zachet_g": 1500,
+      "trophy_g": 26000,
+      "rare_trophy_g": 40000,
+      "rarity": ""
+    },
+    "金目鲈": {
+      "name": "金目鲈",
+      "key": "lates_calcarifer",
+      "zachet_g": 2000,
+      "trophy_g": 30000,
+      "rare_trophy_g": 45000,
+      "rarity": "稀有"
+    },
+    "佛罗里达王八": {
+      "name": "佛罗里达王八",
+      "key": "apalone_ferox",
+      "zachet_g": 1500,
+      "trophy_g": 22000,
+      "rare_trophy_g": 33000,
+      "rarity": "稀有"
+    },
+    "白头鳜鱼": {
+      "name": "白头鳜鱼",
+      "key": "siniperca_whitehead",
+      "zachet_g": 500,
+      "trophy_g": 4200,
+      "rare_trophy_g": 6200,
+      "rarity": "稀有"
+    },
+    "螺丝青鱼": {
+      "name": "螺丝青鱼",
+      "key": "mylopharyngodon_piceus",
+      "zachet_g": 4000,
+      "trophy_g": 55000,
+      "rare_trophy_g": 85000,
+      "rarity": "稀有"
+    },
+    "镜鲤": {
+      "name": "镜鲤",
+      "key": "cyprinus_carpio_mirror",
+      "zachet_g": 1500,
+      "trophy_g": 26000,
+      "rare_trophy_g": 39000,
+      "rarity": ""
+    },
+    "森蚺": {
+      "name": "森蚺",
+      "key": "eunectes_murinus",
+      "zachet_g": 25000,
+      "trophy_g": 115000,
+      "rare_trophy_g": 175000,
+      "rarity": "罕见"
+    },
+    "鳑鲏（渐变）": {
+      "name": "鳑鲏（渐变）",
+      "key": "rhodeus_gradient",
+      "zachet_g": 3,
+      "trophy_g": 8,
+      "rare_trophy_g": 12,
+      "rarity": "稀有"
+    },
+    "清道夫": {
+      "name": "清道夫",
+      "key": "pterygoplichthys",
+      "zachet_g": 250,
+      "trophy_g": 1250,
+      "rare_trophy_g": 1900,
+      "rarity": ""
+    },
+    "乌鲻（zi 第一声）": {
+      "name": "乌鲻（zi 第一声）",
+      "key": "mugil_cephalus",
+      "zachet_g": 500,
+      "trophy_g": 6000,
+      "rare_trophy_g": 9000,
+      "rarity": "稀有"
+    },
+    "泥鳅": {
+      "name": "泥鳅",
+      "key": "misgurnus_anguillicaudatus",
+      "zachet_g": 20,
+      "trophy_g": 80,
+      "rare_trophy_g": 120,
+      "rarity": ""
+    },
+    "红尾鲴（gu 第四声）": {
+      "name": "红尾鲴（gu 第四声）",
+      "key": "xenocypris_redtail",
+      "zachet_g": 160,
+      "trophy_g": 800,
+      "rare_trophy_g": 1200,
+      "rarity": ""
+    },
+    "鸭嘴鱼": {
+      "name": "鸭嘴鱼",
+      "key": "polyodon_spathula",
+      "zachet_g": 3500,
+      "trophy_g": 45000,
+      "rare_trophy_g": 68000,
+      "rarity": "罕见"
+    },
+    "达氏鳇": {
+      "name": "达氏鳇",
+      "key": "wjc_kaluga",
+      "zachet_g": null,
+      "trophy_g": null,
+      "rare_trophy_g": null,
+      "rarity": "罕见"
+    },
+    "河螯虾": {
+      "name": "河螯虾",
+      "key": "wjc_crawfish",
+      "zachet_g": null,
+      "trophy_g": null,
+      "rare_trophy_g": null,
+      "rarity": "常见"
+    },
+    "鳗鱼": {
+      "name": "鳗鱼",
+      "key": "wjc_eel",
+      "zachet_g": 500,
+      "trophy_g": 2500,
+      "rare_trophy_g": 6500,
+      "rarity": "稀有"
+    },
+    "常见拟鲤": {
+      "name": "常见拟鲤",
+      "key": "wjc_roach",
+      "zachet_g": null,
+      "trophy_g": null,
+      "rare_trophy_g": null,
+      "rarity": "常见"
+    },
+    "青蛙": {
+      "name": "青蛙",
+      "key": "wjc_frog",
+      "zachet_g": null,
+      "trophy_g": null,
+      "rare_trophy_g": null,
+      "rarity": "常见"
+    },
+    "鲈鱼": {
+      "name": "鲈鱼",
+      "key": "wjc_perch",
+      "zachet_g": 280,
+      "trophy_g": 2200,
+      "rare_trophy_g": 3600,
+      "rarity": "常见"
+    }
+  }
+}

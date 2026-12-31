@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.log
+rf4next/data/settings.json
+rf4next/data/species_unknown.json
+preview_*.png
+preview_*.miora
+*.miora
