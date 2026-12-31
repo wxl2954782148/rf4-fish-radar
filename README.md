@@ -17,7 +17,7 @@
 ## 快速使用
 
 ### 方式一：直接运行 exe（推荐普通玩家）
-1. 从 GitHub **Releases** 下载 `RF4鱼显雷达.exe`。
+1. 从 GitHub **[Releases 页面](https://github.com/wxl2954782148/rf4-fish-radar/releases/latest)** 下载 `RF4FishRadar-v1.0.0.exe`（可直接右键另存为或重命名为 `RF4鱼显雷达.exe`）。
 2. 打开游戏进入钓鱼场景后，双击运行 `RF4鱼显雷达.exe`（无需安装 Python）。
 3. 右键鱼显卡片（或右键右下角托盘图标）可配置功能；游戏中按 `F9` 查看拉力诊断，中鱼后按 `F5` 开启点锁。
 4. 个人配置、日志和自定义鱼种修改保存在系统目录 `%APPDATA%\RF4FishRadar\`，exe 所在目录保持干净，可直接单文件拷贝分享。
