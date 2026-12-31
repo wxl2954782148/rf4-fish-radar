@@ -785,6 +785,57 @@ class RadarWindow(QWidget):
             self.adjustSize()
 
 
+def ensure_live_injector(st: dict, inj_factory=None, log=None, now: float | None = None, force: bool = False) -> bool:
+    """注入器可用性自愈：游戏窗口尚未就绪导致初始绑定失败后，每 2s 自动重建并同步给补键/点锁。
+
+    st 需含 "inj" / "keep" / "diansuo" / "pid" / "inj_next_try" 键。返回当前注入器是否可用。
+    """
+    now = time.time() if now is None else now
+    cur = st.get("inj")
+    if (not force) and cur is not None and getattr(cur, "available", False) and int(getattr(cur, "hwnd", 0) or 0):
+        return True
+    if now < float(st.get("inj_next_try") or 0.0):
+        return False
+    st["inj_next_try"] = now + 2.0
+    if not st.get("pid"):
+        return False
+    if inj_factory is None:
+        from .inject import OpInjector
+        inj_factory = OpInjector
+    try:
+        new_inj = inj_factory(int(st["pid"]))
+    except Exception as e:
+        if log:
+            log("注入层重建异常 · %s" % e)
+        return False
+    if not getattr(new_inj, "available", False):
+        if log:
+            log("注入层重试仍不可用 · %s" % (getattr(new_inj, "error", "") or ""))
+        try:
+            new_inj.close()
+        except Exception:
+            pass
+        st["inj"] = None
+        if st.get("keep") is not None:
+            st["keep"].injector = None
+        if st.get("diansuo") is not None:
+            st["diansuo"].injector = None
+        return False
+    if cur is not None and cur is not new_inj:
+        try:
+            cur.close()
+        except Exception:
+            pass
+    st["inj"] = new_inj
+    if st.get("keep") is not None:
+        st["keep"].injector = new_inj
+    if st.get("diansuo") is not None:
+        st["diansuo"].injector = new_inj
+    if log:
+        log("注入层已恢复绑定（hwnd=%s），入户补键/点锁已可用" % hex(int(getattr(new_inj, "hwnd", 0) or 0)))
+    return True
+
+
 def run_live(win: RadarWindow):
     """连游戏读帧。游戏没开/没进图时定时重试（2 秒一次），不用重开鱼显。"""
     from . import target as target_mod
@@ -818,13 +869,17 @@ def run_live(win: RadarWindow):
             st["gear"] = GearDiag(mem, t.assembly_base, probe)
             win.gear_diag = st["gear"]
             # 入户补键：op_c_api 注入器 + 补键状态机（注入器失败不影响看鱼）
+            old_inj = st.get("inj")
+            if old_inj is not None:
+                try:
+                    old_inj.close()
+                except Exception:
+                    pass
+            st["inj"] = None
+            st["inj_next_try"] = 0.0
             try:
-                from .inject import OpInjector
-                st["inj"] = OpInjector(t.pid)
-                if not st["inj"].available:
-                    keepauto.log_line("入户补键：注入层不可用 · " + st["inj"].error)
+                ensure_live_injector(st, force=True, log=lambda m: keepauto.log_line("入户补键：" + m))
             except Exception as e:
-                st["inj"] = None
                 keepauto.log_line(f"入户补键：注入层初始化失败 · {e}")
             st["keep"] = keepauto.KeepAuto(probe, injector=st["inj"], cfg_get=lambda: win.cfg)
             # 点锁（T4）：只读 LockReader + 决策引擎（发滚轮；默认关，开关在右键菜单）
@@ -853,6 +908,10 @@ def run_live(win: RadarWindow):
                     return
             else:
                 return
+        try:
+            ensure_live_injector(st, log=lambda m: keepauto.log_line("注入自愈：" + m))
+        except Exception:
+            pass
         probe, fight = st["probe"], st["fight"]
         frames, state = probe.sample()
         st["frames"] = frames
