@@ -37,7 +37,7 @@ CARD_W, CARD_H, GAP = 300, 98, 8
 
 class RodCardData:
     __slots__ = ("rod", "species_key", "name", "weight_g", "grade", "rarity", "stamina", "line_out",
-                 "capacity", "unknown", "state", "depth", "distance", "speed", "load", "physique")
+                 "capacity", "unknown", "state", "depth", "bait_depth", "distance", "speed", "load", "physique")
 
     def __init__(self, **kw):
         for k in self.__slots__:
@@ -154,7 +154,9 @@ class CardWidget(QWidget):
             p.setBrush(Qt.NoBrush)
             x += bw + 8
         seg = None
-        if self.header_mode == "capacity" and d.capacity:
+        if d.bait_depth is not None:
+            seg = f"饵深 {d.bait_depth:.1f}m"
+        elif self.header_mode == "capacity" and d.capacity:
             seg = f"容量 {d.capacity:.1f}m"
         elif self.header_mode == "line" and d.line_out is not None:
             seg = f"出线 {d.line_out:.1f}m"
@@ -165,7 +167,7 @@ class CardWidget(QWidget):
         if seg:
             p.setFont(QFont("Microsoft YaHei UI", 8))
             p.setPen(MUTED)
-            p.drawText(QRectF(x, 56, 110, 18), Qt.AlignLeft | Qt.AlignVCenter, seg)
+            p.drawText(QRectF(x, 56, max(60, CARD_W - x - 88), 18), Qt.AlignLeft | Qt.AlignVCenter, seg)
         # 第二行右侧：当前负荷（与拉力诊断「当前负荷」同源）
         if d.load is not None:
             p.setFont(QFont("Microsoft YaHei UI", 8))
@@ -944,10 +946,10 @@ def run_live(win: RadarWindow):
             _load = rod_load(f.set_address)
             if f.actor == 0:
                 cards.append(RodCardData(rod=_label, state="等待上钩", name=None, grade=0, unknown=False,
-                                         line_out=f.line_out, load=_load))
+                                         line_out=f.line_out, bait_depth=f.bait_depth, load=_load))
                 continue
             d = RodCardData(rod=_label, state="搏鱼中" if f.state == 2 else "已上鱼",
-                            stamina=f.stamina_pct, line_out=f.line_out, depth=f.depth,
+                            stamina=f.stamina_pct, line_out=f.line_out, depth=f.depth, bait_depth=f.bait_depth,
                             distance=f.distance, speed=f.speed, grade=0, load=_load)
             if f.actor:
                 fs = fight.read(f.set_address, f.actor)

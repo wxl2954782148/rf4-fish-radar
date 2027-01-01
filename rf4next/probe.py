@@ -60,6 +60,7 @@ class FishFrame:
     fish_id: str = ""
     state: int | None = None
     depth: float | None = None      # 鱼深(米)
+    bait_depth: float | None = None  # 饵落水深度(米，水面到饵)
     distance: float | None = None   # 鱼离竿距离(米)
     speed: float | None = None      # 远近速度(米/秒，正=远去)
     stamina_pct: int | None = None  # 剩余耐力 %
@@ -72,6 +73,7 @@ class FishFrame:
         return {
             "held": self.held, "set": hex(self.set_address), "fish_id": self.fish_id,
             "state": self.state, "depth": None if self.depth is None else round(self.depth, 2),
+            "bait_depth": None if self.bait_depth is None else round(self.bait_depth, 2),
             "distance": None if self.distance is None else round(self.distance, 2),
             "speed": None if self.speed is None else round(self.speed, 2),
             "stamina": self.stamina_pct,
@@ -117,6 +119,10 @@ def decode_encoded_float_alt(data: bytes, off: int) -> float | None:
     return _f32(struct.pack("<I", (v ^ (num & 0xFFFFFFFF)) & 0xFFFFFFFF), 0)
 
 
+def mem_q(mem: ProcessMemory, addr: int) -> int:
+    return mem.q(addr)
+
+
 class FishStateProbe:
     def __init__(self, target, mem: ProcessMemory | None = None, profile: dict | None = None):
         self.target = target
@@ -136,6 +142,7 @@ class FishStateProbe:
         self._seen_order: dict[int, int] = {}
         self._insp = Inspector(self.mem)
         self._field_ok: dict[tuple[int, str], bool] = {}
+        self._bait_chain: dict[int, tuple[tuple[int, ...], int, str]] = {}  # set -> (指针偏移链, env偏移, 饵类名)
 
     def close(self):
         self.mem.close()
@@ -277,6 +284,111 @@ class FishStateProbe:
                 return None
             return int(math.floor(max(0.0, min(1.0, ratio)) * 100.0 + 0.5))
         except (MemoryError_, LayoutMismatch, LayoutNotReady):
+            return None
+
+    def _env_water_depth(self, env: int, holder: int, env_off: int) -> float | None:
+        """读 BodyEnvironment 水深（+33 active=1，+72 float 米），与鱼深同字段同口径。"""
+        if not env or self.class_of(env) != "BodyEnvironment":
+            return None
+        try:
+            raw = self.mem.read(env + 32, 48)
+            if raw[1] != 1:
+                return None
+            v = _f32(raw, 72 - 32)
+            if v is None or v < -5.0 or v > 10000.0:
+                return None
+            if self._p(holder + env_off) != env:
+                return None
+            return round(max(0.0, v), 2)
+        except (MemoryError_, LayoutMismatch, LayoutNotReady):
+            return None
+
+    def _resolve_bait_chain(self, set_addr: int) -> tuple[tuple[int, ...], int, str] | None:
+        """在钓组 set 的引用字段树（≤4层）里按类名定位饵对象及其 BodyEnvironment。
+
+        优先级：LureSimple（路亚饵本体）> Hook（底钓饵穿在钩上）> Feeder。
+        偏移不写死，按 set 地址缓存；每拍读取时复核类名防对象池复用错位。
+        """
+        ins = self._insp
+        prio = {"LureSimple": 0, "Hook": 1, "Feeder": 2}
+        best: dict[str, tuple[tuple[int, ...], int, str]] = {}
+        seen: set[int] = set()
+
+        def walk(o: int, depth: int, chain: tuple[int, ...]):
+            if not o or o in seen or depth > 4:
+                return
+            seen.add(o)
+            try:
+                c = self.class_of(o)
+            except Exception:
+                return
+            if c in prio:
+                try:
+                    for fx in ins.fields(mem_q(self.mem, o)):
+                        if fx.get("Static") or fx.get("Kind") not in (18, 21, 29):
+                            continue
+                        off = fx["Offset"]
+                        if off < 16 or off > 1020:
+                            continue
+                        cand = self._p(o + off)
+                        if cand and self.class_of(cand) == "BodyEnvironment":
+                            item = (chain + (0,), off, c)   # 占位，下面统一存「到饵」链 + env_off
+                            best[c] = ((chain), off, c)
+                            break
+                except Exception:
+                    pass
+                return
+            if not c or c.startswith(("System.", "UnityEngine", "Transform")) or any(
+                    k in c for k in ("Material", "Shader", "Animation", "Audio")):
+                return
+            try:
+                flds = ins.fields(mem_q(self.mem, o))
+            except Exception:
+                return
+            for fx in flds:
+                if fx.get("Static") or fx.get("Kind") not in (18, 21, 29):
+                    continue
+                off = fx["Offset"]
+                if off < 16 or off > 1016:
+                    continue
+                q = self._p(o + off)
+                if q and 0x10000000000 < q < 0x7fffffffffff:
+                    walk(q, depth + 1, chain + (off,))
+
+        walk(set_addr, 0, ())
+        for want in ("LureSimple", "Hook", "Feeder"):
+            if want in best:
+                return best[want]
+        return None
+
+    def bait_depth_of(self, set_addr: int) -> float | None:
+        if not set_addr:
+            return None
+        cached = self._bait_chain.get(set_addr)
+        if cached is None:
+            try:
+                cached = self._resolve_bait_chain(set_addr)
+            except Exception:
+                cached = None
+            if cached is None:
+                return None
+            self._bait_chain[set_addr] = cached
+        offsets, env_off, want_cls = cached
+        try:
+            cur = set_addr
+            for off in offsets:
+                cur = self._p(cur + off)
+                if not cur:
+                    self._bait_chain.pop(set_addr, None)
+                    return None
+            if self.class_of(cur) != want_cls:
+                self._bait_chain.pop(set_addr, None)
+                return None
+            env = self._p(cur + env_off)
+            return self._env_water_depth(env, cur, env_off)
+        except (MemoryError_, LayoutMismatch, LayoutNotReady):
+            return None
+        except Exception:
             return None
 
     def _fish_depth(self, fish: int, env: int) -> float | None:
@@ -542,6 +654,12 @@ class FishStateProbe:
                     frames.pop()
             except (MemoryError_, LayoutMismatch):
                 continue
+        active_sets = set(sets_order)
+        for k in list(self._bait_chain.keys()):
+            if k not in active_sets:
+                self._bait_chain.pop(k, None)
+        for fr in frames:
+            fr.bait_depth = self.bait_depth_of(fr.set_address)
         return self._order_frames(frames), "ready"
 
     def _i32(self, addr: int) -> int:
