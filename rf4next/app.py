@@ -35,9 +35,18 @@ RARITY_COLORS = {"常见": QColor(150, 156, 170), "罕见": QColor(90, 190, 255)
 CARD_W, CARD_H, GAP = 300, 98, 8
 
 
+def format_wait_text(sec: float | None) -> str:
+    if sec is None or sec < 0:
+        return ""
+    total = int(sec)
+    if total >= 3600:
+        return f"等待 {total // 3600}:{(total % 3600) // 60:02d}:{total % 60:02d}"
+    return f"等待 {total // 60:02d}:{total % 60:02d}"
+
+
 class RodCardData:
     __slots__ = ("rod", "species_key", "name", "weight_g", "grade", "rarity", "stamina", "line_out",
-                 "capacity", "unknown", "state", "depth", "bait_depth", "distance", "speed", "load", "physique")
+                 "capacity", "unknown", "state", "depth", "bait_depth", "distance", "speed", "load", "physique", "wait_sec")
 
     def __init__(self, **kw):
         for k in self.__slots__:
@@ -183,6 +192,10 @@ class CardWidget(QWidget):
             left += (f"  距离 {d.distance:.1f}m" if left else f"距离 {d.distance:.1f}m")
         if left:
             p.drawText(QRectF(14, 76, 150, 16), Qt.AlignLeft | Qt.AlignVCenter, left)
+        elif d.wait_sec is not None:
+            wt = format_wait_text(d.wait_sec)
+            if wt:
+                p.drawText(QRectF(14, 76, 170, 16), Qt.AlignLeft | Qt.AlignVCenter, wt)
         if d.stamina is not None:
             p.drawText(QRectF(CARD_W - 120, 75, 106, 16), Qt.AlignRight | Qt.AlignVCenter, f"耐力：{d.stamina}%")
         p.end()
@@ -846,6 +859,7 @@ def run_live(win: RadarWindow):
     from .mem import ProcessMemory
     from .probe import FishStateProbe
 
+    wait_since: dict[int, float] = {}
     st = {"probe": None, "fight": None, "gear": None, "keep": None, "inj": None, "diansuo": None,
           "frames": [], "next_try": 0.0, "pid": 0, "seen": []}
     win.gear_diag = None
@@ -940,14 +954,22 @@ def run_live(win: RadarWindow):
             return None
 
         cards = []
+        _now = time.time()
+        _cur_sets = {f.set_address for f in frames}
+        for k in list(wait_since.keys()):
+            if k not in _cur_sets:
+                wait_since.pop(k, None)
         for i, f in enumerate(frames):
             _slot = probe.slot_of(f.set_address)
             _label = f"{_slot}号竿" if _slot else f"竿{_seen_rank(st, f.set_address)}"
             _load = rod_load(f.set_address)
             if f.actor == 0:
+                _t0 = wait_since.setdefault(f.set_address, _now)
                 cards.append(RodCardData(rod=_label, state="等待上钩", name=None, grade=0, unknown=False,
-                                         line_out=f.line_out, bait_depth=f.bait_depth, load=_load))
+                                         line_out=f.line_out, bait_depth=f.bait_depth, load=_load,
+                                         wait_sec=max(0.0, _now - _t0)))
                 continue
+            wait_since.pop(f.set_address, None)
             d = RodCardData(rod=_label, state="搏鱼中" if f.state == 2 else "已上鱼",
                             stamina=f.stamina_pct, line_out=f.line_out, depth=f.depth, bait_depth=f.bait_depth,
                             distance=f.distance, speed=f.speed, grade=0, load=_load)
